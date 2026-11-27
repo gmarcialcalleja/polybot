@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-27T19:29:40.745411+00:00",
+  "updated_at": "2026-11-27T22:29:39.574378+00:00",
   "started_at": "2026-11-27",
   "paper_only": true,
   "overall": {
-    "recommendations": 13,
+    "recommendations": 17,
     "settled": 0,
     "wins": 0,
     "losses": 0,
     "partial_settlements": 0,
-    "pending": 13,
+    "pending": 17,
     "unpriced": 0,
     "settlement_errors": 0,
     "accuracy": null,
@@ -17,16 +17,16 @@
     "net_roi": null,
     "settled_budget_usd": 0,
     "budget_roi": null,
-    "pending_spent_usd": 129.07448
+    "pending_spent_usd": 168.81356
   },
   "by_exchange": {
     "Polymarket": {
-      "recommendations": 6,
+      "recommendations": 8,
       "settled": 0,
       "wins": 0,
       "losses": 0,
       "partial_settlements": 0,
-      "pending": 6,
+      "pending": 8,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": null,
@@ -35,15 +35,15 @@
       "net_roi": null,
       "settled_budget_usd": 0,
       "budget_roi": null,
-      "pending_spent_usd": 59.97268
+      "pending_spent_usd": 79.96696
     },
     "Kalshi": {
-      "recommendations": 7,
+      "recommendations": 9,
       "settled": 0,
       "wins": 0,
       "losses": 0,
       "partial_settlements": 0,
-      "pending": 7,
+      "pending": 9,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": null,
@@ -52,17 +52,17 @@
       "net_roi": null,
       "settled_budget_usd": 0,
       "budget_roi": null,
-      "pending_spent_usd": 69.1018
+      "pending_spent_usd": 88.8466
     }
   },
   "by_side": {
     "over": {
-      "recommendations": 7,
+      "recommendations": 8,
       "settled": 0,
       "wins": 0,
       "losses": 0,
       "partial_settlements": 0,
-      "pending": 7,
+      "pending": 8,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": null,
@@ -71,15 +71,15 @@
       "net_roi": null,
       "settled_budget_usd": 0,
       "budget_roi": null,
-      "pending_spent_usd": 69.65681
+      "pending_spent_usd": 79.65629
     },
     "under": {
-      "recommendations": 6,
+      "recommendations": 9,
       "settled": 0,
       "wins": 0,
       "losses": 0,
       "partial_settlements": 0,
-      "pending": 6,
+      "pending": 9,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": null,
@@ -88,17 +88,17 @@
       "net_roi": null,
       "settled_budget_usd": 0,
       "budget_roi": null,
-      "pending_spent_usd": 59.41767
+      "pending_spent_usd": 89.15727
     }
   },
   "by_day": {
     "2026-11-27": {
-      "recommendations": 13,
+      "recommendations": 17,
       "settled": 0,
       "wins": 0,
       "losses": 0,
       "partial_settlements": 0,
-      "pending": 13,
+      "pending": 17,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": null,
@@ -107,7 +107,7 @@
       "net_roi": null,
       "settled_budget_usd": 0,
       "budget_roi": null,
-      "pending_spent_usd": 129.07448
+      "pending_spent_usd": 168.81356
     }
   }
 }

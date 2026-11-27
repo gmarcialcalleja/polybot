@@ -100,7 +100,8 @@
       "entry_price": "0.64",
       "entry_fee_usd": "0.17672",
       "spent_usd": "9.99432",
-      "unspent_usd": "0.00568"
+      "unspent_usd": "0.00568",
+      "last_checked_at": "2026-11-27T22:28:36.612298+00:00"
     },
     {
       "key": "2026-11-27:Polymarket:7363158:over",
@@ -199,7 +200,8 @@
       "entry_price": "0.47",
       "entry_fee_usd": "0.25807",
       "spent_usd": "9.99647",
-      "unspent_usd": "0.00353"
+      "unspent_usd": "0.00353",
+      "last_checked_at": "2026-11-27T22:28:36.725077+00:00"
     },
     {
       "key": "2026-11-27:Polymarket:7383561:over",
@@ -298,7 +300,8 @@
       "entry_price": "0.42",
       "entry_fee_usd": "0.28172",
       "spent_usd": "9.99632",
-      "unspent_usd": "0.00368"
+      "unspent_usd": "0.00368",
+      "last_checked_at": "2026-11-27T22:28:36.837085+00:00"
     },
     {
       "key": "2026-11-27:Polymarket:7386382:under",
@@ -416,7 +419,8 @@
       "entry_price": "0.7",
       "entry_fee_usd": "0.14774",
       "spent_usd": "9.99674",
-      "unspent_usd": "0.00326"
+      "unspent_usd": "0.00326",
+      "last_checked_at": "2026-11-27T22:28:36.949225+00:00"
     },
     {
       "key": "2026-11-27:Polymarket:7386908:under",
@@ -547,7 +551,8 @@
       "entry_price": "0.8",
       "entry_fee_usd": "0.09896",
       "spent_usd": "9.99496",
-      "unspent_usd": "0.00504"
+      "unspent_usd": "0.00504",
+      "last_checked_at": "2026-11-27T22:28:37.061133+00:00"
     },
     {
       "key": "2026-11-27:Polymarket:7363348:under",
@@ -664,7 +669,8 @@
       "entry_price": "0.86",
       "entry_fee_usd": "0.06947",
       "spent_usd": "9.99387",
-      "unspent_usd": "0.00613"
+      "unspent_usd": "0.00613",
+      "last_checked_at": "2026-11-27T22:28:37.173857+00:00"
     },
     {
       "key": "2026-11-27:Kalshi:KXNBAPTS-26NOV27NOPLAC-LACBLOPEZ11-15:over",
@@ -751,7 +757,8 @@
       "entry_price": "0.25",
       "entry_fee_usd": "0.4988",
       "spent_usd": "9.9988",
-      "unspent_usd": "0.0012"
+      "unspent_usd": "0.0012",
+      "last_checked_at": "2026-11-27T22:28:37.331492+00:00"
     },
     {
       "key": "2026-11-27:Kalshi:KXNBAPTS-26NOV27LALSAS-LALLDONCIC77-40:over",
@@ -838,7 +845,8 @@
       "entry_price": "0.26",
       "entry_fee_usd": "0.4849",
       "spent_usd": "9.8449",
-      "unspent_usd": "0.1551"
+      "unspent_usd": "0.1551",
+      "last_checked_at": "2026-11-27T22:28:37.369537+00:00"
     },
     {
       "key": "2026-11-27:Kalshi:KXNBAPTS-26NOV27PHIIND-INDPSIAKAM43-20:over",
@@ -925,7 +933,8 @@
       "entry_price": "0.69",
       "entry_fee_usd": "0.2097",
       "spent_usd": "9.8697",
-      "unspent_usd": "0.1303"
+      "unspent_usd": "0.1303",
+      "last_checked_at": "2026-11-27T22:28:37.407729+00:00"
     },
     {
       "key": "2026-11-27:Kalshi:KXNBAPTS-26NOV27NOPLAC-LACBLOPEZ11-20:over",
@@ -1012,7 +1021,8 @@
       "entry_price": "0.09",
       "entry_fee_usd": "0.5963",
       "spent_usd": "9.9563",
-      "unspent_usd": "0.0437"
+      "unspent_usd": "0.0437",
+      "last_checked_at": "2026-11-27T22:28:37.448504+00:00"
     },
     {
       "key": "2026-11-27:Kalshi:KXNBAPTS-26NOV27MEMMIN-MEMTJEROME2-25:under",
@@ -1117,7 +1127,8 @@
       "entry_price": "0.64",
       "entry_fee_usd": "0.2420",
       "spent_usd": "9.8420",
-      "unspent_usd": "0.1580"
+      "unspent_usd": "0.1580",
+      "last_checked_at": "2026-11-27T22:28:37.487160+00:00"
     },
     {
       "key": "2026-11-27:Kalshi:KXNBAPTS-26NOV27PHIIND-INDANEMBHARD2-20:under",
@@ -1220,7 +1231,8 @@
       "entry_price": "0.73",
       "entry_fee_usd": "0.1794",
       "spent_usd": "9.6694",
-      "unspent_usd": "0.3306"
+      "unspent_usd": "0.3306",
+      "last_checked_at": "2026-11-27T22:28:37.525383+00:00"
     },
     {
       "key": "2026-11-27:Kalshi:KXNBAPTS-26NOV27GSWPOR-PORJHOLIDAY5-20:under",
@@ -1324,7 +1336,432 @@
       "entry_price": "0.75",
       "entry_fee_usd": "0.1707",
       "spent_usd": "9.9207",
-      "unspent_usd": "0.0793"
+      "unspent_usd": "0.0793",
+      "last_checked_at": "2026-11-27T22:28:37.564141+00:00"
+    },
+    {
+      "key": "2026-11-27:Polymarket:7393874:over",
+      "date": "2026-11-27",
+      "recorded_at": "2026-11-27T22:29:38.739113+00:00",
+      "quote_at": "2026-11-27T22:28:37.566144+00:00",
+      "delivery": "discord_acknowledged",
+      "run_id": "46076845150",
+      "venue": "Polymarket",
+      "market_id": "7393874",
+      "token": "97048245719053894214586428721253601883597295072341991367114399707706102359996",
+      "side": "over",
+      "player": "Brook Lopez",
+      "threshold": 20,
+      "url": "https://polymarket.com/event/nba-nop-lac-2026-11-27?tid=7393874",
+      "model_probability": 0.5,
+      "estimated_roi": 4.313776316368451,
+      "quote_snapshot": {
+        "id": "7393874",
+        "venue": "Polymarket",
+        "side": "over",
+        "outcome": "YES",
+        "player": "Brook Lopez",
+        "threshold": 20,
+        "token": "97048245719053894214586428721253601883597295072341991367114399707706102359996",
+        "no_token": "97926604582628442194257003696170301026738657884732948593431651506539185595971",
+        "event": "nba-nop-lac-2026-11-27",
+        "question": "Brook Lopez: Points O/U 19.5",
+        "url": "https://polymarket.com/event/nba-nop-lac-2026-11-27?tid=7393874",
+        "fee_enabled": true,
+        "fee_schedule": {
+          "exponent": 1,
+          "rate": 0.05,
+          "takerOnly": true,
+          "rebateRate": 0.15
+        },
+        "fee_type": "sports_fees_v3",
+        "price": 0.09,
+        "depth_usd": 18.09,
+        "timestamp": "2026-11-27T22:28:28.002000+00:00",
+        "shares": 106.27,
+        "fee_usd": 0.43518,
+        "fee_per_share": 0.0040950409334713465,
+        "minimum_shares": 5.0,
+        "fee_rate": 0.05,
+        "fee_exponent": 1,
+        "fee_source": "Gamma market feesEnabled/feeSchedule",
+        "fee_formula": "shares * rate * price * (1-price); USDC rounded to 5 decimals",
+        "fee_assumption": "General taker entry fee; no rebates, broker charges or exit trade modeled.",
+        "edge": 0.4059049590665287,
+        "raw_edge": 0.41000000000000003,
+        "cost_per_share": 0.09409504093347135,
+        "ev_per_dollar": 4.313776316368451,
+        "expected_roi": 4.313776316368451,
+        "win_roi": 9.627552632736903,
+        "fractional_kelly": 0.11201643036726093,
+        "selection_id": "Polymarket:7393874:over",
+        "team": "LAC",
+        "position": "C",
+        "opponent": "NOP",
+        "position_source": "ESPN roster",
+        "defense_rank": 27,
+        "estimate": {
+          "probability": 0.5,
+          "raw_hit_rate": 0.5,
+          "hits": 2,
+          "sample": 4,
+          "current_games": 16,
+          "current_weight": 1.0,
+          "baseline_hit_rate": null,
+          "baseline_sample": 28,
+          "minutes_proxy": 24.0,
+          "notes": [
+            "ESPN game logs; usage estimated from box scores and team totals (rounded player minutes).",
+            "Minutes eligibility uses last 5 games, not a confirmed minutes projection.",
+            "Historical opponents classified by today's DvP snapshot.",
+            "LOW SAMPLE: only 4 current bottom-10 matchups."
+          ]
+        },
+        "stats_profile": "https://www.espn.com/nba/player/_/id/3448/brook-lopez",
+        "stats_provider": "ESPN",
+        "usage": 0.21560478973845568,
+        "prior_usage": 0.17004137530616967,
+        "game_log_sources": [
+          "ESPN regular-season game logs 2027",
+          "ESPN regular-season game logs 2026"
+        ],
+        "defender_context": null
+      },
+      "status": "pending",
+      "result": null,
+      "payout_usd": null,
+      "net_profit_usd": null,
+      "budget_usd": "10.00",
+      "shares": "106.27",
+      "entry_price": "0.09",
+      "entry_fee_usd": "0.43518",
+      "spent_usd": "9.99948",
+      "unspent_usd": "0.00052"
+    },
+    {
+      "key": "2026-11-27:Polymarket:7379726:under",
+      "date": "2026-11-27",
+      "recorded_at": "2026-11-27T22:29:39.070283+00:00",
+      "quote_at": "2026-11-27T22:28:37.566144+00:00",
+      "delivery": "discord_acknowledged",
+      "run_id": "46076845150",
+      "venue": "Polymarket",
+      "market_id": "7379726",
+      "token": "86953748467696272394729581782485189447318349813661463570281636191342135656740",
+      "side": "under",
+      "player": "Andrew Nembhard",
+      "threshold": 20,
+      "url": "https://polymarket.com/event/nba-phi-ind-2026-11-27?tid=7379726",
+      "model_probability": 1,
+      "estimated_roi": 0.3697122503701924,
+      "quote_snapshot": {
+        "id": "7379726",
+        "venue": "Polymarket",
+        "side": "under",
+        "outcome": "NO",
+        "player": "Andrew Nembhard",
+        "threshold": 20,
+        "token": "86953748467696272394729581782485189447318349813661463570281636191342135656740",
+        "no_token": "86953748467696272394729581782485189447318349813661463570281636191342135656740",
+        "event": "nba-phi-ind-2026-11-27",
+        "question": "Andrew Nembhard: Points O/U 19.5",
+        "url": "https://polymarket.com/event/nba-phi-ind-2026-11-27?tid=7379726",
+        "fee_enabled": true,
+        "fee_schedule": {
+          "exponent": 1,
+          "rate": 0.05,
+          "takerOnly": true,
+          "rebateRate": 0.15
+        },
+        "fee_type": "sports_fees_v3",
+        "settlement_note": "Model assumes participation and normal settlement; review the market rules for inactivity or cancellation.",
+        "price": 0.72,
+        "depth_usd": 13.68,
+        "timestamp": "2026-11-27T22:24:15.455000+00:00",
+        "shares": 13.69,
+        "fee_usd": 0.138,
+        "fee_per_share": 0.010080350620891161,
+        "minimum_shares": 5.0,
+        "fee_rate": 0.05,
+        "fee_exponent": 1,
+        "fee_source": "Gamma market feesEnabled/feeSchedule",
+        "fee_formula": "shares * rate * price * (1-price); USDC rounded to 5 decimals",
+        "fee_assumption": "General taker entry fee; no rebates, broker charges or exit trade modeled.",
+        "edge": 0.26991964937910884,
+        "raw_edge": 0.28,
+        "cost_per_share": 0.7300803506208912,
+        "ev_per_dollar": 0.3697122503701924,
+        "expected_roi": 0.3697122503701924,
+        "win_roi": 0.3697122503701924,
+        "fractional_kelly": 0.25,
+        "selection_id": "Polymarket:7379726:under",
+        "team": "IND",
+        "position": "PG",
+        "opponent": "PHI",
+        "position_source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/2027/players?view=players_wl",
+        "defense_rank": 10,
+        "estimate": {
+          "probability": 1,
+          "raw_hit_rate": 1.0,
+          "hits": 7,
+          "sample": 7,
+          "current_games": 13,
+          "current_weight": 1.0,
+          "baseline_hit_rate": null,
+          "baseline_sample": 34,
+          "minutes_proxy": 32.8,
+          "notes": [
+            "ESPN game logs; usage estimated from box scores and team totals (rounded player minutes).",
+            "Under model: historical games against currently top-10 positional defenses.",
+            "Minutes eligibility uses the last 5 games, not a confirmed minutes projection.",
+            "No qualifying individual defender evidence found; this is not proof the opponent lacks strong defenders.",
+            "Availability caution: unavailable/unconfirmed opponents: Jaylen Brown, Joel Embiid, Ariel Hukporti",
+            "Defender context is supporting evidence only; no numerical probability boost or confirmed POA matchup."
+          ]
+        },
+        "stats_profile": "https://www.espn.com/nba/player/_/id/4395712/andrew-nembhard",
+        "stats_provider": "ESPN",
+        "usage": 0.22397659646943313,
+        "prior_usage": 0.2376950143889322,
+        "game_log_sources": [
+          "ESPN regular-season game logs 2027",
+          "ESPN regular-season game logs 2026",
+          "ESPN regular-season game logs 2025"
+        ],
+        "defender_context": {
+          "team": "PHI",
+          "perimeter_defenders": [],
+          "shot_blockers": [],
+          "unavailable": [
+            "Jaylen Brown",
+            "Joel Embiid",
+            "Ariel Hukporti"
+          ],
+          "data_gaps": [],
+          "confirmed_assignment": false,
+          "probability_adjustment": 0,
+          "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
+        }
+      },
+      "status": "pending",
+      "result": null,
+      "payout_usd": null,
+      "net_profit_usd": null,
+      "budget_usd": "10.00",
+      "shares": "13.69",
+      "entry_price": "0.72",
+      "entry_fee_usd": "0.13800",
+      "spent_usd": "9.99480",
+      "unspent_usd": "0.00520"
+    },
+    {
+      "key": "2026-11-27:Kalshi:KXNBAPTS-26NOV27MEMMIN-MEMTJEROME2-20:under",
+      "date": "2026-11-27",
+      "recorded_at": "2026-11-27T22:29:39.574212+00:00",
+      "quote_at": "2026-11-27T22:28:37.566144+00:00",
+      "delivery": "discord_acknowledged",
+      "run_id": "46076845150",
+      "venue": "Kalshi",
+      "market_id": "KXNBAPTS-26NOV27MEMMIN-MEMTJEROME2-20",
+      "token": null,
+      "side": "under",
+      "player": "Ty Jerome",
+      "threshold": 20,
+      "url": "https://kalshi.com/markets/kxnbapts/nba-player-points/kxnbapts-26nov27memmin",
+      "model_probability": 1,
+      "estimated_roi": 1.5221189834851647,
+      "quote_snapshot": {
+        "id": "KXNBAPTS-26NOV27MEMMIN-MEMTJEROME2-20",
+        "venue": "Kalshi",
+        "side": "under",
+        "outcome": "NO",
+        "player": "Ty Jerome",
+        "threshold": 20,
+        "event": "KXNBAPTS-26NOV27MEMMIN",
+        "question": "Ty Jerome: 20+ points",
+        "url": "https://kalshi.com/markets/kxnbapts/nba-player-points/kxnbapts-26nov27memmin",
+        "fee_type": "quadratic",
+        "fee_multiplier": 1,
+        "settlement_note": "Inactive/DNP or cancellation can settle at a fair price; ROI assumes a played, normally settled game.",
+        "price": 0.38,
+        "fee_per_share": 0.016492,
+        "fee_usd": 0.4123,
+        "shares": 25,
+        "depth_usd": 12.92,
+        "timestamp": "2026-11-27T22:29:36.885275+00:00",
+        "timestamp_basis": "fresh REST order-book retrieval; no book timestamp supplied",
+        "edge": 0.6035079999999999,
+        "raw_edge": 0.62,
+        "cost_per_share": 0.396492,
+        "ev_per_dollar": 1.5221189834851647,
+        "expected_roi": 1.5221189834851647,
+        "win_roi": 1.5221189834851647,
+        "fractional_kelly": 0.25,
+        "selection_id": "Kalshi:KXNBAPTS-26NOV27MEMMIN-MEMTJEROME2-20:under",
+        "team": "MEM",
+        "position": "SG",
+        "opponent": "MIN",
+        "position_source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/2027/players?view=players_wl",
+        "defense_rank": 5,
+        "estimate": {
+          "probability": 1,
+          "raw_hit_rate": 1.0,
+          "hits": 1,
+          "sample": 1,
+          "current_games": 12,
+          "current_weight": 1.0,
+          "baseline_hit_rate": null,
+          "baseline_sample": 23,
+          "minutes_proxy": 28.4,
+          "notes": [
+            "ESPN game logs; usage estimated from box scores and team totals (rounded player minutes).",
+            "Under model: historical games against currently top-10 positional defenses.",
+            "Minutes eligibility uses the last 5 games, not a confirmed minutes projection.",
+            "LOW SAMPLE: 1 current strong-defense matchups.",
+            "No qualifying individual defender evidence found; this is not proof the opponent lacks strong defenders.",
+            "Availability caution: unavailable/unconfirmed opponents: LaMelo Ball, Jaylen Clark, Donte DiVincenzo, Anthony Edwards",
+            "Defender context is supporting evidence only; no numerical probability boost or confirmed POA matchup."
+          ]
+        },
+        "stats_profile": "https://www.espn.com/nba/player/_/id/4065733/ty-jerome",
+        "stats_provider": "ESPN",
+        "usage": 0.3264984809474661,
+        "prior_usage": 0.32642411508459557,
+        "game_log_sources": [
+          "ESPN regular-season game logs 2027",
+          "ESPN regular-season game logs 2026",
+          "ESPN regular-season game logs 2025"
+        ],
+        "defender_context": {
+          "team": "MIN",
+          "perimeter_defenders": [],
+          "shot_blockers": [],
+          "unavailable": [
+            "LaMelo Ball",
+            "Jaylen Clark",
+            "Donte DiVincenzo",
+            "Anthony Edwards"
+          ],
+          "data_gaps": [],
+          "confirmed_assignment": false,
+          "probability_adjustment": 0,
+          "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
+        }
+      },
+      "status": "pending",
+      "result": null,
+      "payout_usd": null,
+      "net_profit_usd": null,
+      "budget_usd": "10.00",
+      "shares": "25",
+      "entry_price": "0.38",
+      "entry_fee_usd": "0.4123",
+      "spent_usd": "9.9123",
+      "unspent_usd": "0.0877"
+    },
+    {
+      "key": "2026-11-27:Kalshi:KXNBAPTS-26NOV27GSWPOR-PORSHENDERSON00-15:under",
+      "date": "2026-11-27",
+      "recorded_at": "2026-11-27T22:29:39.574321+00:00",
+      "quote_at": "2026-11-27T22:28:37.566144+00:00",
+      "delivery": "discord_acknowledged",
+      "run_id": "46076845150",
+      "venue": "Kalshi",
+      "market_id": "KXNBAPTS-26NOV27GSWPOR-PORSHENDERSON00-15",
+      "token": null,
+      "side": "under",
+      "player": "Scoot Henderson",
+      "threshold": 15,
+      "url": "https://kalshi.com/markets/kxnbapts/nba-player-points/kxnbapts-26nov27gswpor",
+      "model_probability": 0.8,
+      "estimated_roi": 0.5458937198067635,
+      "quote_snapshot": {
+        "id": "KXNBAPTS-26NOV27GSWPOR-PORSHENDERSON00-15",
+        "venue": "Kalshi",
+        "side": "under",
+        "outcome": "NO",
+        "player": "Scoot Henderson",
+        "threshold": 15,
+        "event": "KXNBAPTS-26NOV27GSWPOR",
+        "question": "Scoot Henderson: 15+ points",
+        "url": "https://kalshi.com/markets/kxnbapts/nba-player-points/kxnbapts-26nov27gswpor",
+        "fee_type": "quadratic",
+        "fee_multiplier": 1,
+        "settlement_note": "Inactive/DNP or cancellation can settle at a fair price; ROI assumes a played, normally settled game.",
+        "price": 0.5,
+        "fee_per_share": 0.0175,
+        "fee_usd": 0.3325,
+        "shares": 19,
+        "depth_usd": 29.0,
+        "timestamp": "2026-11-27T22:29:33.007127+00:00",
+        "timestamp_basis": "fresh REST order-book retrieval; no book timestamp supplied",
+        "edge": 0.2825000000000001,
+        "raw_edge": 0.30000000000000004,
+        "cost_per_share": 0.5175,
+        "ev_per_dollar": 0.5458937198067635,
+        "expected_roi": 0.5458937198067635,
+        "win_roi": 0.9323671497584543,
+        "fractional_kelly": 0.14637305699481867,
+        "selection_id": "Kalshi:KXNBAPTS-26NOV27GSWPOR-PORSHENDERSON00-15:under",
+        "team": "POR",
+        "position": "PG",
+        "opponent": "GSW",
+        "position_source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/2027/players?view=players_wl",
+        "defense_rank": 7,
+        "estimate": {
+          "probability": 0.8,
+          "raw_hit_rate": 0.8,
+          "hits": 4,
+          "sample": 5,
+          "current_games": 17,
+          "current_weight": 1.0,
+          "baseline_hit_rate": null,
+          "baseline_sample": 26,
+          "minutes_proxy": 25.6,
+          "notes": [
+            "ESPN game logs; usage estimated from box scores and team totals (rounded player minutes).",
+            "Under model: historical games against currently top-10 positional defenses.",
+            "Minutes eligibility uses the last 5 games, not a confirmed minutes projection.",
+            "No qualifying individual defender evidence found; this is not proof the opponent lacks strong defenders.",
+            "Availability caution: unavailable/unconfirmed opponents: Jimmy Butler III, Stephen Curry, Moses Moody, Kristaps Porzingis",
+            "Defender context is supporting evidence only; no numerical probability boost or confirmed POA matchup."
+          ]
+        },
+        "stats_profile": "https://www.espn.com/nba/player/_/id/4683678/scoot-henderson",
+        "stats_provider": "ESPN",
+        "usage": 0.22565847715957385,
+        "prior_usage": 0.24690860476468468,
+        "game_log_sources": [
+          "ESPN regular-season game logs 2027",
+          "ESPN regular-season game logs 2026",
+          "ESPN regular-season game logs 2025"
+        ],
+        "defender_context": {
+          "team": "GSW",
+          "perimeter_defenders": [],
+          "shot_blockers": [],
+          "unavailable": [
+            "Jimmy Butler III",
+            "Stephen Curry",
+            "Moses Moody",
+            "Kristaps Porzingis"
+          ],
+          "data_gaps": [],
+          "confirmed_assignment": false,
+          "probability_adjustment": 0,
+          "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
+        }
+      },
+      "status": "pending",
+      "result": null,
+      "payout_usd": null,
+      "net_profit_usd": null,
+      "budget_usd": "10.00",
+      "shares": "19",
+      "entry_price": "0.5",
+      "entry_fee_usd": "0.3325",
+      "spent_usd": "9.8325",
+      "unspent_usd": "0.1675"
     }
   ]
 }
