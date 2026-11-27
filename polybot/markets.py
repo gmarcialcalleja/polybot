@@ -222,6 +222,7 @@ def quote(http, contract, stake):
     fee = fee_for_order(shares, p, rate)
     return {'price': price, 'depth_usd': depth, 'timestamp': quoted_at.isoformat(),
             'shares': float(shares), 'fee_usd': float(fee), 'fee_per_share': float(fee/shares),
+            'minimum_shares': float(data.get('min_order_size') or 0),
             'fee_rate': float(rate), 'fee_exponent': 1 if rate else None,
             'fee_source': 'Gamma market feesEnabled/feeSchedule',
             'fee_formula': 'shares * rate * price * (1-price); USDC rounded to 5 decimals',

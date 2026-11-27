@@ -1,4 +1,5 @@
 import argparse
+import copy
 import json
 import os
 import sys
@@ -9,11 +10,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from .http import Http, SourceError
-from . import kalshi
+from . import kalshi, ledger
 from .espn import ESPN
 from .markets import (available, contracts, event_spread, nba_events, quote, rosters, slate)
 from .model import estimate, high_roi_picks, top_picks, value
-from .report import bet_label, payloads, send
+from .report import bet_label, payloads, sections, send
 from .stats import POSITIONS, defense, normalize, team
 from .unders import DefenderContext, context_notes, estimate_under
 
@@ -244,20 +245,39 @@ def main():
     webhook = os.environ.get('DISCORD_WEBHOOK_URL', '')
     if not args.dry_run and not webhook:
         raise SourceError('Missing DISCORD_WEBHOOK_URL. Add it in GitHub Settings > Secrets and variables > Actions.')
+    history = ledger.load()
+    ledger.settle(history, http)
+    # Store completed settlement checks even when today's analysis/delivery fails.
+    if not args.dry_run:
+        ledger.save(history)
     report = analyze(http, day, tz, stake)
+    report['run_id'] = os.environ.get('GITHUB_RUN_ID')
+    projected_history = copy.deepcopy(history)
+    for section in sections(report):
+        ledger.record(projected_history, section, report, delivery='preview_only')
     folder = Path('reports')
     folder.mkdir(exist_ok=True)
     (folder / f'{day}.json').write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding='utf-8')
     messages = payloads(report)
-    (folder / f'{day}-discord.json').write_text(json.dumps(messages, indent=2, ensure_ascii=False), encoding='utf-8')
+    performance_preview = ledger.performance_message(projected_history, preview=True)
+    (folder / f'{day}-discord.json').write_text(json.dumps(messages+[performance_preview], indent=2, ensure_ascii=False), encoding='utf-8')
     for message in messages:
         print(message['content'])
     for pick in report['picks'] + report.get('under_picks', []):
         print(f"{pick['venue']} {pick['player']} {bet_label(pick)} | edge +{pick['edge']*100:.1f} pp")
     if not args.dry_run:
-        for message in messages:
+        for section, message in zip(sections(report), messages):
             send(webhook, message)
+            # Only an acknowledged message becomes a real paper recommendation.
+            # Persist after each section so a later Discord failure cannot lose it.
+            ledger.record(history, section, report)
+            ledger.save(history)
+        performance = ledger.performance_message(history)
+        send(webhook, performance)
+        print(performance['content'])
         print('Discord exchange reports delivered.')
+    else:
+        print(performance_preview['content'])
     if report['status'] == 'degraded':
         print('::warning::Report completed with partial data; inspect exchange statuses and screening reasons.')
     return 1 if report['status'] == 'failed' or (args.strict and report['status'] == 'degraded') else 0

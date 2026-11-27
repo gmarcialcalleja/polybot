@@ -14,10 +14,11 @@ def bet_label(pick):
     return f"{pick['threshold']}+ points (OVER)"
 
 
-def payloads(report):
+def sections(report):
+    """The exact exchange/side sections delivered to Discord, also used by the ledger."""
     if 'venues' not in report:
-        return [payload(report)]
-    messages = []
+        return [report]
+    results = []
     for data in report['venues'].values():
         sections = [{**data, 'direction': 'over', 'valued': data.get('over_valued', data['valued'])}]
         if 'unders' in data:
@@ -28,8 +29,22 @@ def payloads(report):
                 combined.update(status='failed', error=report['error'], message=report['message'])
             elif not report.get('games'):
                 combined['message'] = report.get('message', 'No NBA games scheduled today.')
-            messages.append(payload(combined))
-    return messages
+            results.append(combined)
+    return results
+
+
+def recommendations(section):
+    """Distinct contracts actually displayed, including ROI-only cards."""
+    seen = set()
+    for pick in section.get('picks', []) + section.get('high_roi_picks', []):
+        key = (pick.get('venue', section.get('venue')), pick['id'], pick.get('side', 'over'))
+        if key not in seen:
+            seen.add(key)
+            yield pick
+
+
+def payloads(report):
+    return [payload(section) for section in sections(report)]
 
 
 def payload(report):
