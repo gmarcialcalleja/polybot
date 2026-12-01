@@ -4877,16 +4877,32 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "11.67",
+      "net_profit_usd": "1.67610",
       "budget_usd": "10.00",
       "shares": "11.67",
       "entry_price": "0.85",
       "entry_fee_usd": "0.07440",
       "spent_usd": "9.99390",
-      "unspent_usd": "0.00610"
+      "unspent_usd": "0.00610",
+      "last_checked_at": "2026-12-01T04:26:29.879171+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-01T04:26:29.879192+00:00",
+      "settlement_source": "https://gamma-api.polymarket.com/markets/7470843",
+      "settlement_evidence": {
+        "id": "7470843",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null
+      }
     },
     {
       "key": "2026-11-30:Polymarket:7485929:over",
@@ -4976,16 +4992,32 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "10.19",
+      "net_profit_usd": "0.19381",
       "budget_usd": "10.00",
       "shares": "10.19",
       "entry_price": "0.98",
       "entry_fee_usd": "0.00999",
       "spent_usd": "9.99619",
-      "unspent_usd": "0.00381"
+      "unspent_usd": "0.00381",
+      "last_checked_at": "2026-12-01T04:26:29.890931+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-01T04:26:29.890945+00:00",
+      "settlement_source": "https://gamma-api.polymarket.com/markets/7485929",
+      "settlement_evidence": {
+        "id": "7485929",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null
+      }
     },
     {
       "key": "2026-11-30:Polymarket:7471014:under",
@@ -5105,16 +5137,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "19.13",
+      "net_profit_usd": "9.13467",
       "budget_usd": "10.00",
       "shares": "19.13",
       "entry_price": "0.51",
       "entry_fee_usd": "0.23903",
       "spent_usd": "9.99533",
-      "unspent_usd": "0.00467"
+      "unspent_usd": "0.00467",
+      "last_checked_at": "2026-12-01T04:26:29.986616+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-01T04:26:29.986627+00:00",
+      "settlement_source": "https://gamma-api.polymarket.com/markets/7471014",
+      "settlement_evidence": {
+        "id": "7471014",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null
+      }
     },
     {
       "key": "2026-11-30:Polymarket:7471580:under",
@@ -5221,16 +5269,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99476",
       "budget_usd": "10.00",
       "shares": "15.82",
       "entry_price": "0.62",
       "entry_fee_usd": "0.18636",
       "spent_usd": "9.99476",
-      "unspent_usd": "0.00524"
+      "unspent_usd": "0.00524",
+      "last_checked_at": "2026-12-01T04:26:30.084120+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-01T04:26:30.084137+00:00",
+      "settlement_source": "https://gamma-api.polymarket.com/markets/7471580",
+      "settlement_evidence": {
+        "id": "7471580",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null
+      }
     },
     {
       "key": "2026-11-30:Polymarket:7471597:under",
@@ -5338,16 +5402,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99922",
       "budget_usd": "10.00",
       "shares": "35.73",
       "entry_price": "0.27",
       "entry_fee_usd": "0.35212",
       "spent_usd": "9.99922",
-      "unspent_usd": "0.00078"
+      "unspent_usd": "0.00078",
+      "last_checked_at": "2026-12-01T04:26:30.180173+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-01T04:26:30.180187+00:00",
+      "settlement_source": "https://gamma-api.polymarket.com/markets/7471597",
+      "settlement_evidence": {
+        "id": "7471597",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null
+      }
     },
     {
       "key": "2026-11-30:Kalshi:KXNBAPTS-26NOV30BOSDAL-BOSJTATUM0-20:over",
@@ -5425,16 +5505,32 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "11",
+      "net_profit_usd": "1.6565",
       "budget_usd": "10.00",
       "shares": "11",
       "entry_price": "0.84",
       "entry_fee_usd": "0.1035",
       "spent_usd": "9.3435",
-      "unspent_usd": "0.6565"
+      "unspent_usd": "0.6565",
+      "last_checked_at": "2026-12-01T04:26:30.342420+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-01T04:26:30.342439+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26NOV30BOSDAL-BOSJTATUM0-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26NOV30BOSDAL-BOSJTATUM0-20",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-01T03:39:25.84718Z"
+      }
     },
     {
       "key": "2026-11-30:Kalshi:KXNBAPTS-26NOV30NOPSAC-NOPZWILLIAMSON1-15:over",
@@ -5512,16 +5608,32 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "11",
+      "net_profit_usd": "1.2386",
       "budget_usd": "10.00",
       "shares": "11",
       "entry_price": "0.88",
       "entry_fee_usd": "0.0814",
       "spent_usd": "9.7614",
-      "unspent_usd": "0.2386"
+      "unspent_usd": "0.2386",
+      "last_checked_at": "2026-12-01T04:26:30.360837+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-01T04:26:30.360850+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26NOV30NOPSAC-NOPZWILLIAMSON1-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26NOV30NOPSAC-NOPZWILLIAMSON1-15",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-01T04:09:20.847739Z"
+      }
     },
     {
       "key": "2026-11-30:Kalshi:KXNBAPTS-26NOV30NOPSAC-SACDACUFF5-30:over",
@@ -5606,7 +5718,8 @@
       "entry_price": "0.34",
       "entry_fee_usd": "0.4399",
       "spent_usd": "9.9599",
-      "unspent_usd": "0.0401"
+      "unspent_usd": "0.0401",
+      "last_checked_at": "2026-12-01T04:26:30.379795+00:00"
     },
     {
       "key": "2026-11-30:Kalshi:KXNBAPTS-26NOV30BOSDAL-DALKIRVING11-20:under",
@@ -5713,16 +5826,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "20",
+      "net_profit_usd": "10.0505",
       "budget_usd": "10.00",
       "shares": "20",
       "entry_price": "0.48",
       "entry_fee_usd": "0.3495",
       "spent_usd": "9.9495",
-      "unspent_usd": "0.0505"
+      "unspent_usd": "0.0505",
+      "last_checked_at": "2026-12-01T04:26:30.398710+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-01T04:26:30.398729+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26NOV30BOSDAL-DALKIRVING11-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26NOV30BOSDAL-DALKIRVING11-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-01T03:33:46.002521Z"
+      }
     },
     {
       "key": "2026-11-30:Kalshi:KXNBAPTS-26NOV30SASMIL-MILRROLLINS13-15:under",
@@ -5816,16 +5945,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0",
+      "net_profit_usd": "-9.7110",
       "budget_usd": "10.00",
       "shares": "16",
       "entry_price": "0.59",
       "entry_fee_usd": "0.2710",
       "spent_usd": "9.7110",
-      "unspent_usd": "0.2890"
+      "unspent_usd": "0.2890",
+      "last_checked_at": "2026-12-01T04:26:30.418035+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-01T04:26:30.418048+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26NOV30SASMIL-MILRROLLINS13-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26NOV30SASMIL-MILRROLLINS13-15",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-01T02:55:25.857142Z"
+      }
     },
     {
       "key": "2026-11-30:Kalshi:KXNBAPTS-26NOV30SASMIL-MILTHERRO11-30:under",
@@ -5920,16 +6065,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "11",
+      "net_profit_usd": "1.7613",
       "budget_usd": "10.00",
       "shares": "11",
       "entry_price": "0.83",
       "entry_fee_usd": "0.1087",
       "spent_usd": "9.2387",
-      "unspent_usd": "0.7613"
+      "unspent_usd": "0.7613",
+      "last_checked_at": "2026-12-01T04:26:30.436857+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-01T04:26:30.436870+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26NOV30SASMIL-MILTHERRO11-30",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26NOV30SASMIL-MILTHERRO11-30",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-01T03:27:35.849503Z"
+      }
     }
   ]
 }
