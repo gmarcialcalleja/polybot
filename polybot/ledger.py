@@ -9,6 +9,7 @@ from pathlib import Path
 
 from . import kalshi, markets
 from .http import SourceError
+from .evaluation import calibration
 from .report import recommendations
 
 LEDGER = Path('tracking/ledger.json')
@@ -161,10 +162,13 @@ def settle(data, http):
             bet.pop('settlement_error', None)
             if payout is None:
                 continue
-            returned = number(bet['shares'])*payout
+            money = {}
+            if not bet.get('observation_only'):
+                returned = number(bet['shares'])*payout
+                money = {'payout_usd': str(returned),
+                         'net_profit_usd': str(returned-number(bet['spent_usd']))}
             bet.update(status='settled', result='win' if payout == 1 else 'loss' if payout == 0 else 'partial',
-                       payout_per_share=str(payout), payout_usd=str(returned),
-                       net_profit_usd=str(returned-number(bet['spent_usd'])), settled_at=now(),
+                       payout_per_share=str(payout), **money, settled_at=now(),
                        settlement_source=url,
                        settlement_evidence={k: market.get(k) for k in
                            ('id', 'ticker', 'status', 'result', 'closed', 'umaResolutionStatus',
@@ -180,7 +184,7 @@ def totals(bets):
     spent = sum((number(b['spent_usd']) for b in settled), Decimal(0))
     profit = sum((number(b['net_profit_usd']) for b in settled), Decimal(0))
     decisive = counts['win']+counts['loss']
-    return {'recommendations': len(bets), 'settled': len(settled), 'wins': counts['win'],
+    return {'calibration': calibration(bets), 'recommendations': len(bets), 'settled': len(settled), 'wins': counts['win'],
             'losses': counts['loss'], 'partial_settlements': counts['partial'],
             'pending': sum(b['status'] == 'pending' for b in bets),
             'unpriced': sum(b['status'] == 'unpriced' for b in bets),
@@ -197,6 +201,7 @@ def totals(bets):
 def summary(data):
     bets = data['bets']
     return {'updated_at': now(), 'started_at': data['started_at'], 'paper_only': True,
+            'model_id': data.get('model_id', 'baseline_v1'),
             'overall': totals(bets),
             'by_exchange': {v: totals([b for b in bets if b['venue'] == v]) for v in ('Polymarket', 'Kalshi')},
             'by_side': {v: totals([b for b in bets if b['side'] == v]) for v in ('over', 'under')},
@@ -206,10 +211,14 @@ def summary(data):
 def save(data, path=LEDGER, performance_path=PERFORMANCE):
     # Atomic replace prevents interrupted writes from silently erasing history.
     for target, content in ((path, data), (performance_path, summary(data))):
-        target.parent.mkdir(parents=True, exist_ok=True)
-        temporary = target.with_suffix('.tmp')
-        temporary.write_text(json.dumps(content, indent=2, ensure_ascii=False, allow_nan=False)+'\n', encoding='utf-8')
-        temporary.replace(target)
+        save_json(target, content)
+
+
+def save_json(target, content):
+    target.parent.mkdir(parents=True, exist_ok=True)
+    temporary = target.with_suffix('.tmp')
+    temporary.write_text(json.dumps(content, indent=2, ensure_ascii=False, allow_nan=False)+'\n', encoding='utf-8')
+    temporary.replace(target)
 
 
 def performance_message(data, preview=False):
@@ -220,7 +229,11 @@ def performance_message(data, preview=False):
         return (f"{label}: {t['wins']}W / {t['losses']}L | win rate {accuracy} | "
                 f"net profit ${t['net_profit_usd']:+.2f} | net ROI {roi}")
     t = s['overall']
-    content = ('NBA bot — $10-per-pick PAPER performance' + (' — PREVIEW, NOT SAVED' if preview else '') + '\n'
+    c = t['calibration']
+    calibration_line = (f"Baseline calibration: n={c['count']}; Brier {c['brier_score']:.3f} "
+                        f"(lower better); predicted {c['mean_predicted']:.1%} / observed {c['observed_win_rate']:.1%}.\n"
+                        if c['count'] else 'Baseline calibration: no settled binary bets yet.\n')
+    content = ('NBA bot — $10-per-pick PAPER performance — BASELINE v1' + (' — PREVIEW, NOT SAVED' if preview else '') + '\n'
                + line('Overall', t) + '\n'
                + '\n'.join(line(v, totals_) for v, totals_ in s['by_exchange'].items()) + '\n'
                + f"{t['recommendations']} unique recommendations; {t['pending']} pending; "
@@ -228,6 +241,7 @@ def performance_message(data, preview=False):
                + f"Settled spend including entry fees: ${t['settled_spent_usd']:.2f}. "
                f"Pending spend: ${t['pending_spent_usd']:.2f}.\n"
                + f"Settlement checks needing attention: {t['settlement_errors']}.\n"
+               + calibration_line
                + 'ROI = settled net profit / settled actual spend. Pending bets are not losses. '
                'Win rate excludes partial settlements. $10 budget per distinct date/exchange/market/side; '
                'unused cash is retained. Simulated fills at reported asks, not actual trading returns. '

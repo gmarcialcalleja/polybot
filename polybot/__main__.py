@@ -10,7 +10,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from .http import Http, SourceError
-from . import kalshi, ledger
+from . import kalshi, ledger, challenger, comparison
 from .espn import ESPN
 from .markets import (available, contracts, event_spread, nba_events, quote, rosters, slate)
 from .model import estimate, high_roi_picks, top_picks, value
@@ -64,6 +64,7 @@ def analyze(http, day, tz, stake):
         position_cache = {}
         position_errors = {}
         candidates = []
+        challenger_inputs = []
         now = datetime.now(timezone.utc)
         print(f"Screening {len(props)} contracts across both exchanges...", flush=True)
         for contract in props:
@@ -96,6 +97,9 @@ def analyze(http, day, tz, stake):
                             raise
                     position, position_source = position_cache[key]
                 rank = ranks[position][player['opponent']]
+                # Challenger sees the common validated slate, NOT only baseline-qualified contracts.
+                challenger_inputs.append({'contract': contract, 'player': player,
+                                          'position': position, 'rank': rank})
                 if side == 'over' and rank < 21:
                     raise SourceError('opponent is not a bottom-10 positional defense')
                 if side == 'under' and not 1 <= rank <= 10:
@@ -148,7 +152,15 @@ def analyze(http, day, tz, stake):
                                                      for s in report['skipped']):
                     data['status'] = 'degraded'
                     data['error'] = 'Some player stats fetches failed; see the report artifact.'
-        return finalize(report)
+        report = finalize(report)
+        try:
+            report['challenger'] = challenger.analyze(http, challenger_inputs, stats_provider, stats_cache,
+                report, day, {'Polymarket': quote, 'Kalshi': kalshi.quote})
+        except Exception as exc:
+            # The research lane must never take down the established baseline.
+            report['challenger'] = {'model_id': challenger.MODEL_ID, 'status': 'failed',
+                                    'candidates': [], 'picks': [], 'errors': [type(exc).__name__]}
+        return report
     except SourceError as exc:
         report['status'] = 'failed'
         report['error'] = str(exc)
@@ -250,17 +262,41 @@ def main():
     # Store completed settlement checks even when today's analysis/delivery fails.
     if not args.dry_run:
         ledger.save(history)
+    shadow_history = None
+    try:
+        shadow_history = comparison.load()
+        comparison.settle(shadow_history, http)
+        if not args.dry_run:
+            comparison.save(shadow_history)
+    except Exception as exc:
+        print(f'::warning::Challenger history unavailable ({type(exc).__name__}); baseline continues; no reset.')
+        shadow_history = None
     report = analyze(http, day, tz, stake)
     report['run_id'] = os.environ.get('GITHUB_RUN_ID')
     projected_history = copy.deepcopy(history)
     for section in sections(report):
         ledger.record(projected_history, section, report, delivery='preview_only')
+    shadow_preview = None
+    if shadow_history is not None:
+        try:
+            shadow_preview = copy.deepcopy(shadow_history)
+            comparison.record(shadow_preview, report)
+        except Exception as exc:
+            print(f'::warning::Challenger preview unavailable ({type(exc).__name__}); baseline continues.')
+            shadow_preview = shadow_history = None
     folder = Path('reports')
     folder.mkdir(exist_ok=True)
     (folder / f'{day}.json').write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding='utf-8')
     messages = payloads(report)
     performance_preview = ledger.performance_message(projected_history, preview=True)
-    (folder / f'{day}-discord.json').write_text(json.dumps(messages+[performance_preview], indent=2, ensure_ascii=False), encoding='utf-8')
+    extras = []
+    if shadow_preview is not None:
+        try:
+            extras = [comparison.message(shadow_preview, report, preview=True)]
+        except Exception as exc:
+            print(f'::warning::Challenger summary unavailable ({type(exc).__name__}); baseline continues.')
+            shadow_history = None
+    (folder / f'{day}-discord.json').write_text(json.dumps(messages+[performance_preview]+extras, indent=2, ensure_ascii=False), encoding='utf-8')
     for message in messages:
         print(message['content'])
     for pick in report['picks'] + report.get('under_picks', []):
@@ -275,9 +311,22 @@ def main():
         performance = ledger.performance_message(history)
         send(webhook, performance)
         print(performance['content'])
+        if shadow_history is not None:
+            # These are research snapshots, not baseline recommendations or orders.
+            # Save before posting so missing Discord summaries cannot erase the experiment.
+            try:
+                comparison.record(shadow_history, report)
+                comparison.save(shadow_history)
+                shadow_message = comparison.message(shadow_history, report)
+                send(webhook, shadow_message)
+                print(shadow_message['content'])
+            except Exception as exc:
+                print(f'::warning::Challenger tracking/delivery failed ({type(exc).__name__}); baseline completed.')
         print('Discord exchange reports delivered.')
     else:
         print(performance_preview['content'])
+        for message in extras:
+            print(message['content'])
     if report['status'] == 'degraded':
         print('::warning::Report completed with partial data; inspect exchange statuses and screening reasons.')
     return 1 if report['status'] == 'failed' or (args.strict and report['status'] == 'degraded') else 0

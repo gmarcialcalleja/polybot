@@ -80,6 +80,45 @@ Starting November 27, 2026, every successfully acknowledged Discord pick is reta
 
 Settlement references: [Polymarket market state](https://docs.polymarket.com/api-reference/markets/get-market-by-id), [Kalshi market results and dollar settlement fields](https://docs.kalshi.com/api-reference/market/get-market).
 
+## Baseline vs challenger: prospective paper-only experiment
+
+The existing points estimators (`model.py` and `unders.py`), selection rules and historical `tracking/ledger.json` remain the **baseline_v1**. Existing bet entries are not migrated, relabeled, re-priced or used to fit the challenger. Baseline performance gains derived calibration statistics without rewriting old forecasts. There are **no trade execution calls** in either lane; only public-data GETs and Discord notifications.
+
+**challenger_v2.0** runs alongside the baseline on the same validated, unstarted slate. It has independent eligibility (including middle-ranked defenses rather than only baseline-qualified cohorts), quotes, selections and files:
+
+* `tracking/challenger_v2_ledger.json`: separate $10-budget paper picks plus a prospective observation log, frozen parameters and evaluation protocol.
+* `tracking/challenger_v2_performance.json`: separate W/L, actual-spend net ROI, fees, pending outcomes, probability scores, matched comparisons and defense ablation.
+* Daily `reports/YYYY-MM-DD.json`: candidate distributions, skipped reasons, source provenance, conservative selection probabilities and experimental defense forecasts. A separately labeled Discord research summary follows the usual baseline reports/counters. Missing challenger data or tracker errors warn without replacing baseline picks/history. Dry runs never persist either ledger.
+
+### Frozen forecasting recipe (not fitted or already validated)
+
+1. Use up to **82 completed regular-season appearances strictly before the report date**, with at least 30 appearances, five current-season games and an appearance within 14 days. Insufficient/stale histories are skipped, not filled. Historical DNP filtering retains the existing provider semantics; the forecast is conditional on participation, while paper results follow the exchange's actual DNP rules.
+2. Split the latest 20 from the remaining older games with **no overlap**. Recent mass is `n_recent / (n_recent + 20)`; older games retain the rest. Within the two groups use game-order half-lives of 10 and 40 appearances. There is no switch to full confidence at ten season appearances. This is a design assumption, not an empirically optimized weight.
+3. Project a **minutes proxy**, `0.5 × last3_mean + 0.3 × last10_mean + 0.2 × last20_mean`, capped at 48; require at least 20 projected minutes. Historical scores are rescaled by projected/historical minutes, bounded to 0.5–1.5. Flag recent role instability if last-three minutes differ by more than 25% from last-ten minutes, and withhold that player's paper picks while retaining forecasts for evaluation. Available data supports observed minutes and current injury eligibility only—not confirmed starting roles, projected teammate replacement usage, or invented lineup assignments. No unsupported usage-rate adjustment is applied.
+4. Form a weighted empirical score distribution with Gaussian smoothing. Kernel width is `sqrt(max(3, 0.4 × score_sd)^2 + (recent_minutes_sd × recent_points_per_minute)^2 + score_variance / effective_n)`. Here `effective_n = 1 / sum(normalized_weight^2)`. The minute-variance term accounts for some role uncertainty; it is not a validated predictive interval. Use the half-point boundary for integer points. Numerical/safety probabilities are bounded to 1–99%; clipping alone is **not** calibration. These bandwidth choices are frozen assumptions, not a claim that scores follow a Poisson distribution or the model is profitable.
+5. Every threshold has **one** underlying distribution: `P(under threshold−0.5) = 1 − P(points ≥ threshold)`. This applies across both exchanges; each side still uses its actual executable ask and venue fees.
+6. Screen with a conservative heuristic: `p_lower = max(0, p − 1.64 × sqrt(p(1−p)/effective_n + 0.03^2))`. Require `p_lower − entry_cost_per_share > 0`, reliable minutes and the existing $10 quote/depth/availability checks. This heuristic is **not** a formal confidence bound and is not trained on recent losses. Rank by conservative edge, at most three distinct players per venue/side. For opposing recommendations on a player across venues/lines, only the side with highest conservative edge survives. Huge model ROI does not bypass these checks. No automatic Kelly betting is performed.
+
+### Defense is an ablation, not an invented backtest
+
+We do not have archived pregame DvP snapshots to honestly validate the defense feature retrospectively. Consequently the active defense coefficient starts at **zero**. Save an alternative forecast that shifts historical score centers by up to ±3%, linearly from DvP rank 1 to 30, using the **current pregame** defense snapshot. This is a prespecified experimental hypothesis, not a validated benefit or a named-defender probability boost. Its later binary outcomes are scored alongside no-adjustment forecasts. Defense stays OFF until manual review of genuinely prospective holdout evidence; no automatic activation is implemented. Historical games are never backtested against today's defense ranks to claim predictive improvement.
+
+### Future evaluation, not optimization of the losing ledger
+
+The challenger begins collecting forecasts only at launch; imports before that date are rejected. Freeze its model ID, parameters and protocol in its own ledger. Parameter changes with the same ID are rejected, and a future methodological revision needs a new version/ledger. The first **14 calendar days** are development monitoring; dates from day 15 onward are prospective validation. No learning from the existing baseline bet outcomes occurs, and no calibrator is fit on this small record. Historical player games are permitted forecasting inputs, not held-out performance evidence.
+
+Track three different comparisons explicitly:
+
+* **Own paper portfolios:** per-model win rate, net profit and ROI after entry fees. Different selections/exposures make these portfolio comparisons, not a controlled accuracy test. The baseline retains its full historical record; the challenger starts fresh.
+* **Matched forecasts:** freeze both probabilities on the same market/date where the baseline actually supplied a forecast, regardless of whether it was selected. One side per market (prefer OVER, otherwise UNDER); opposite-side baseline probabilities are complemented when necessary for the same payout event. Quotes from both venues can refer to correlated player games; they are not independent samples. Forecasts that only the challenger can evaluate are scored separately, not counted as baseline failures.
+* **Defense ablation:** paired no-defense vs experimental-defense forecasts on the same future outcomes. Store rank, snapshot source, timestamp, both forecasts and settlement evidence.
+
+Each evaluation reports probability-bin counts with mean forecast vs observed win rate, **Brier score** and **log loss** (lower is better). Log-loss numerical evaluation clips to 1e−6; exact legacy 0/1 predictions are not rewritten. Binary scores exclude pending, partial and disputed outcomes. Brier/log loss assess broader probability quality, not calibration alone. Money results still include partial payouts and exclude pending bets. Count unique player/date groups as well as individual market forecasts to disclose correlation.
+
+Holdout evidence is flagged insufficient until at least **14 settled validation dates and 200 unique validation player/date groups**, not merely 200 correlated contracts. Reaching that threshold only permits manual review; it does **not** prove profitability, validate arbitrary bins or automatically promote the challenger. No historical quotes or defense rankings are invented to reach the sample target. Subsequent daily cycles settle forecasts and paper picks through the same public official-result adapters. The scheduled time is unchanged.
+
+Method references: [probability calibration and evaluation limitations](https://scikit-learn.org/stable/modules/calibration.html), [chronological validation](https://scikit-learn.org/stable/modules/cross_validation.html#time-series-split).
+
 ## Local use
 
 Requires Python 3.12 or newer. Run from this repository:
@@ -98,7 +137,7 @@ For an actual local delivery, set `DISCORD_WEBHOOK_URL` in your process environm
 
 ## Operation and troubleshooting
 
-* Every run writes `reports/YYYY-MM-DD.json` (including per-exchange and under results) plus a JSON array of Discord payload previews (normally four pick messages plus a paper-performance preview; an early shared failure/no-games result can have two pick messages plus performance). Live runs also persist `tracking/ledger.json` and `tracking/performance.json`. Actions uploads reports and tracking files as a 14-day backup artifact, including screening skip reasons. The committed ledger is permanent Git history, not an expiring artifact. Public files contain player/market data, never the webhook.
+* Every run writes `reports/YYYY-MM-DD.json` (including baseline and challenger results) plus Discord payload previews (normally four baseline pick messages, baseline performance and a separately labeled challenger summary). Early shared failure/no-games results may have fewer pick messages. Live runs persist both independent ledgers/performance files. Actions uploads reports and tracking files as a 14-day backup artifact. Committed ledgers have permanent Git history, not expiring artifact history. Public files contain player/market data, never the webhook.
 * ESPN/defense responses have short local caches, with player, position and team lookups reused across exchanges. Cache files, local environments, secrets and generated reports are ignored by Git. Prices are always fetched fresh.
 * Total source failures produce an explicit data-unavailable report and a failing Actions run. Partial source failures mark the report degraded, print a GitHub Actions warning, and retain specific error/skip reasons; they do not mark a delivered partial report as a failed delivery. Use `--strict` to also exit nonzero for degraded data (for diagnostics). Missing liquidity or ineligible players are recorded as skips. A missing webhook fails before delivery without printing the secret; Discord delivery errors still exit nonzero.
 * Discord posts are not automatically retried after a timeout, to avoid duplicate deliveries. Re-running a successful job or manually delivering a second report can post twice.

@@ -215,6 +215,7 @@ class DeliveryLedgerTests(unittest.TestCase):
              patch('polybot.__main__.payloads', return_value=[{'content': 'a'}, {'content': 'b'}]), \
              patch('polybot.__main__.Http'), patch('polybot.__main__.Path'), \
              patch('polybot.__main__.ledger.load', return_value=data), \
+             patch('polybot.__main__.comparison.load', side_effect=SourceError('Separate research lane not under this test')), \
              patch('polybot.__main__.ledger.save') as save, \
              patch('polybot.__main__.send', side_effect=sent) as send, patch('builtins.print'):
             if fail_second:
