@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:01:04.629810+00:00",
+  "updated_at": "2026-12-06T21:38:47.412161+00:00",
   "started_at": "2026-11-27",
   "paper_only": true,
   "model_id": "baseline_v1",
@@ -49,12 +49,12 @@
       ],
       "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
     },
-    "recommendations": 100,
+    "recommendations": 110,
     "settled": 93,
     "wins": 48,
     "losses": 44,
     "partial_settlements": 1,
-    "pending": 7,
+    "pending": 17,
     "unpriced": 0,
     "settlement_errors": 0,
     "accuracy": 0.5217391304347826,
@@ -63,7 +63,7 @@
     "net_roi": -0.15147992935938062,
     "settled_budget_usd": 930,
     "budget_roi": -0.14921986021505376,
-    "pending_spent_usd": 68.35518
+    "pending_spent_usd": 167.88849
   },
   "by_exchange": {
     "Polymarket": {
@@ -112,12 +112,12 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 39,
+      "recommendations": 44,
       "settled": 38,
       "wins": 22,
       "losses": 16,
       "partial_settlements": 0,
-      "pending": 1,
+      "pending": 6,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": 0.5789473684210527,
@@ -126,7 +126,7 @@
       "net_roi": -0.1244060730906249,
       "settled_budget_usd": 380,
       "budget_roi": -0.12436281578947368,
-      "pending_spent_usd": 9.99888
+      "pending_spent_usd": 59.98289
     },
     "Kalshi": {
       "calibration": {
@@ -174,12 +174,12 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 61,
+      "recommendations": 66,
       "settled": 55,
       "wins": 26,
       "losses": 28,
       "partial_settlements": 1,
-      "pending": 6,
+      "pending": 11,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": 0.48148148148148145,
@@ -188,7 +188,7 @@
       "net_roi": -0.1706582259313918,
       "settled_budget_usd": 550,
       "budget_roi": -0.16639381818181817,
-      "pending_spent_usd": 58.3563
+      "pending_spent_usd": 107.9056
     }
   },
   "by_side": {
@@ -238,12 +238,12 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 53,
+      "recommendations": 59,
       "settled": 49,
       "wins": 26,
       "losses": 23,
       "partial_settlements": 0,
-      "pending": 4,
+      "pending": 10,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": 0.5306122448979592,
@@ -252,7 +252,7 @@
       "net_roi": -0.12511059128903887,
       "settled_budget_usd": 490,
       "budget_roi": -0.12350085714285715,
-      "pending_spent_usd": 39.54928
+      "pending_spent_usd": 99.22519
     },
     "under": {
       "calibration": {
@@ -300,12 +300,12 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 47,
+      "recommendations": 51,
       "settled": 44,
       "wins": 22,
       "losses": 21,
       "partial_settlements": 1,
-      "pending": 3,
+      "pending": 7,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": 0.5116279069767442,
@@ -314,7 +314,7 @@
       "net_roi": -0.18097546869249417,
       "settled_budget_usd": 440,
       "budget_roi": -0.17786147727272728,
-      "pending_spent_usd": 28.8059
+      "pending_spent_usd": 68.6633
     }
   },
   "by_day": {
@@ -922,12 +922,12 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 7,
+      "recommendations": 17,
       "settled": 0,
       "wins": 0,
       "losses": 0,
       "partial_settlements": 0,
-      "pending": 7,
+      "pending": 17,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": null,
@@ -936,7 +936,7 @@
       "net_roi": null,
       "settled_budget_usd": 0,
       "budget_roi": null,
-      "pending_spent_usd": 68.35518
+      "pending_spent_usd": 167.88849
     }
   }
 }
