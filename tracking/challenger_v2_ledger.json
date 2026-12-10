@@ -2544,7 +2544,8 @@
       "entry_price": "0.33",
       "entry_fee_usd": "0.32413",
       "spent_usd": "9.99973",
-      "unspent_usd": "0.00027"
+      "unspent_usd": "0.00027",
+      "last_checked_at": "2026-12-10T04:53:48.195120+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673453:over",
@@ -2820,7 +2821,8 @@
       "entry_price": "0.16",
       "entry_fee_usd": "0.40307",
       "spent_usd": "9.99987",
-      "unspent_usd": "0.00013"
+      "unspent_usd": "0.00013",
+      "last_checked_at": "2026-12-10T04:53:48.307954+00:00"
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-10:over",
@@ -3075,16 +3077,32 @@
           "ESPN regular-season game logs 2026"
         ]
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0",
+      "net_profit_usd": "-9.5864",
       "budget_usd": "10.00",
       "shares": "23",
       "entry_price": "0.4",
       "entry_fee_usd": "0.3864",
       "spent_usd": "9.5864",
-      "unspent_usd": "0.4136"
+      "unspent_usd": "0.4136",
+      "last_checked_at": "2026-12-10T04:53:48.343942+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:48.343961+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-10",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:31.465601Z"
+      }
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASKJOHNSON3-10:over",
@@ -3339,16 +3357,32 @@
           "ESPN regular-season game logs 2026"
         ]
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0",
+      "net_profit_usd": "-9.7218",
       "budget_usd": "10.00",
       "shares": "29",
       "entry_price": "0.32",
       "entry_fee_usd": "0.4418",
       "spent_usd": "9.7218",
-      "unspent_usd": "0.2782"
+      "unspent_usd": "0.2782",
+      "last_checked_at": "2026-12-10T04:53:48.380032+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:48.380055+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASKJOHNSON3-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASKJOHNSON3-10",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:36.517301Z"
+      }
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASSCASTLE5-20:over",
@@ -3603,16 +3637,32 @@
           "ESPN regular-season game logs 2026"
         ]
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "30",
+      "net_profit_usd": "20.2508",
       "budget_usd": "10.00",
       "shares": "30",
       "entry_price": "0.31",
       "entry_fee_usd": "0.4492",
       "spent_usd": "9.7492",
-      "unspent_usd": "0.2508"
+      "unspent_usd": "0.2508",
+      "last_checked_at": "2026-12-10T04:53:48.416852+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:48.416868+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASSCASTLE5-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASSCASTLE5-20",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:27:26.46586Z"
+      }
     }
   ],
   "model_id": "challenger_v2.0",
@@ -22884,7 +22934,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:48.531421+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646163",
@@ -22924,7 +22975,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:48.649522+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646165",
@@ -22964,7 +23016,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:48.672219+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646423",
@@ -23004,7 +23057,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 3
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:48.791210+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646426",
@@ -23044,7 +23098,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 3
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:48.907847+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646428",
@@ -23084,7 +23139,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:48.929672+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646430",
@@ -23124,7 +23180,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:49.047474+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646431",
@@ -23164,7 +23221,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:49.158798+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646432",
@@ -23204,7 +23262,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:49.269576+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646433",
@@ -23244,7 +23303,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:49.382559+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646435",
@@ -23284,7 +23344,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:49.515840+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646441",
@@ -23324,7 +23385,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:49.629157+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646442",
@@ -23364,7 +23426,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:49.743297+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646444",
@@ -23404,7 +23467,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:49.856256+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646445",
@@ -23444,7 +23508,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:49.965843+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646447",
@@ -23484,7 +23549,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:50.086116+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646865",
@@ -23524,7 +23590,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:50.196844+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646868",
@@ -23564,7 +23631,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:50.312265+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646870",
@@ -23604,7 +23672,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:50.426563+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646872",
@@ -23644,7 +23713,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:50.539796+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7647544",
@@ -23684,7 +23754,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 2
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:50.651611+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7656069",
@@ -23724,7 +23795,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 3
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:50.767946+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673443",
@@ -23764,7 +23836,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 4
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:50.882403+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673445",
@@ -23804,7 +23877,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 4
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:50.998899+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673447",
@@ -23844,7 +23918,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 4
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.109745+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673451",
@@ -23884,7 +23959,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.221957+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673453",
@@ -23924,7 +24000,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.245058+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673455",
@@ -23964,7 +24041,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.359616+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673457",
@@ -24004,7 +24082,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.383453+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673461",
@@ -24044,7 +24123,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.497384+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673463",
@@ -24084,7 +24164,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.606431+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673465",
@@ -24124,7 +24205,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.721445+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673467",
@@ -24164,7 +24246,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.833167+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7674397",
@@ -24204,7 +24287,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:51.948618+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7676330",
@@ -24244,7 +24328,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:52.081737+00:00"
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-20",
@@ -24258,8 +24343,8 @@
       "side": "over",
       "player": "Victor Wembanyama",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.8300268662802617,
       "baseline_probability": 1,
       "no_defense_probability": 0.8300268662802617,
@@ -24284,6 +24369,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
+      },
+      "last_checked_at": "2026-12-10T04:53:52.118359+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.118370+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-20",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T03:41:36.061984Z"
       }
     },
     {
@@ -24298,8 +24399,8 @@
       "side": "over",
       "player": "Jaylen Wells",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.8750270665774966,
       "baseline_probability": null,
       "no_defense_probability": 0.8750270665774966,
@@ -24324,6 +24425,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 4
+      },
+      "last_checked_at": "2026-12-10T04:53:52.154573+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.154595+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMJWELLS0-5",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMJWELLS0-5",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:35:26.062032Z"
       }
     },
     {
@@ -24338,8 +24455,8 @@
       "side": "over",
       "player": "Julian Champagnie",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.13918933414406245,
       "baseline_probability": null,
       "no_defense_probability": 0.13918933414406245,
@@ -24364,6 +24481,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:52.190949+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.190959+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:36.515277Z"
       }
     },
     {
@@ -24378,8 +24511,8 @@
       "side": "over",
       "player": "Kris Murray",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.5466608218435512,
       "baseline_probability": null,
       "no_defense_probability": 0.5466608218435512,
@@ -24404,6 +24537,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:52.228023+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.228033+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMKMURRAY24-5",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMKMURRAY24-5",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:28:01.612333Z"
       }
     },
     {
@@ -24418,8 +24567,8 @@
       "side": "over",
       "player": "Jaylen Wells",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.11038189613163925,
       "baseline_probability": null,
       "no_defense_probability": 0.11038189613163925,
@@ -24444,6 +24593,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 4
+      },
+      "last_checked_at": "2026-12-10T04:53:52.263455+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.263464+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMJWELLS0-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMJWELLS0-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:35:31.112042Z"
       }
     },
     {
@@ -24458,8 +24623,8 @@
       "side": "over",
       "player": "Jaylen Wells",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.30311326689514895,
       "baseline_probability": null,
       "no_defense_probability": 0.30311326689514895,
@@ -24484,6 +24649,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 4
+      },
+      "last_checked_at": "2026-12-10T04:53:52.299649+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.299658+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMJWELLS0-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMJWELLS0-15",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:35:31.111568Z"
       }
     },
     {
@@ -24498,8 +24679,8 @@
       "side": "over",
       "player": "Jaylen Wells",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.6050293167934095,
       "baseline_probability": null,
       "no_defense_probability": 0.6050293167934095,
@@ -24524,6 +24705,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 4
+      },
+      "last_checked_at": "2026-12-10T04:53:52.334930+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.334938+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMJWELLS0-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMJWELLS0-10",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:35:26.063503Z"
       }
     },
     {
@@ -24538,8 +24735,8 @@
       "side": "over",
       "player": "Cam Spencer",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.25648534984533694,
       "baseline_probability": null,
       "no_defense_probability": 0.25648534984533694,
@@ -24564,6 +24761,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 2
+      },
+      "last_checked_at": "2026-12-10T04:53:52.370235+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.370245+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMCSPENCER24-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMCSPENCER24-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:56.526971Z"
       }
     },
     {
@@ -24578,8 +24791,8 @@
       "side": "over",
       "player": "Cam Spencer",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.4730860850597846,
       "baseline_probability": null,
       "no_defense_probability": 0.4730860850597846,
@@ -24604,6 +24817,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 2
+      },
+      "last_checked_at": "2026-12-10T04:53:52.407540+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.407551+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMCSPENCER24-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMCSPENCER24-15",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:27:56.524202Z"
       }
     },
     {
@@ -24618,8 +24847,8 @@
       "side": "over",
       "player": "Taylor Hendricks",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.6963762215150562,
       "baseline_probability": null,
       "no_defense_probability": 0.6963762215150562,
@@ -24644,6 +24873,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:52.443213+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.443222+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMTHENDRICKS22-5",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMTHENDRICKS22-5",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:11:36.073658Z"
       }
     },
     {
@@ -24658,8 +24903,8 @@
       "side": "over",
       "player": "Dylan Harper",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.18044867540181145,
       "baseline_probability": 0.16666666666666666,
       "no_defense_probability": 0.18044867540181145,
@@ -24684,6 +24929,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:52.479656+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.479666+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDHARPER2-25",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDHARPER2-25",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:51.515165Z"
       }
     },
     {
@@ -24698,8 +24959,8 @@
       "side": "over",
       "player": "Dylan Harper",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.38886133586995797,
       "baseline_probability": 0.16666666666666666,
       "no_defense_probability": 0.38886133586995797,
@@ -24724,6 +24985,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:52.515426+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.515436+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDHARPER2-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDHARPER2-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:51.514593Z"
       }
     },
     {
@@ -24738,8 +25015,8 @@
       "side": "over",
       "player": "Dylan Harper",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.649309428792298,
       "baseline_probability": 0.6666666666666666,
       "no_defense_probability": 0.649309428792298,
@@ -24764,6 +25041,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:52.551627+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.551637+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDHARPER2-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDHARPER2-15",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:51.512094Z"
       }
     },
     {
@@ -24778,8 +25071,8 @@
       "side": "over",
       "player": "Dylan Harper",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.8523626488707916,
       "baseline_probability": 1,
       "no_defense_probability": 0.8523626488707916,
@@ -24804,6 +25097,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:52.588050+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.588058+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDHARPER2-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDHARPER2-10",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:46.415097Z"
       }
     },
     {
@@ -24818,8 +25127,8 @@
       "side": "over",
       "player": "De'Aaron Fox",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.5704804477877853,
       "baseline_probability": null,
       "no_defense_probability": 0.5704804477877853,
@@ -24844,6 +25153,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:52.623930+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.623940+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDFOX4-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDFOX4-15",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:29:36.261156Z"
       }
     },
     {
@@ -24858,8 +25183,8 @@
       "side": "over",
       "player": "De'Aaron Fox",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.8042342657254814,
       "baseline_probability": null,
       "no_defense_probability": 0.8042342657254814,
@@ -24884,6 +25209,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:52.660560+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.660570+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDFOX4-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDFOX4-10",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:29:31.014205Z"
       }
     },
     {
@@ -24898,8 +25239,8 @@
       "side": "over",
       "player": "Devin Vassell",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.4325523168992689,
       "baseline_probability": null,
       "no_defense_probability": 0.4325523168992689,
@@ -24924,6 +25265,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 3
+      },
+      "last_checked_at": "2026-12-10T04:53:52.697175+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.697184+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDVASSELL24-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDVASSELL24-15",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:27:41.062238Z"
       }
     },
     {
@@ -24938,8 +25295,8 @@
       "side": "over",
       "player": "Devin Vassell",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.7096275136832982,
       "baseline_probability": null,
       "no_defense_probability": 0.7096275136832982,
@@ -24964,6 +25321,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 3
+      },
+      "last_checked_at": "2026-12-10T04:53:52.733380+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.733390+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDVASSELL24-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDVASSELL24-10",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T04:53:21.066018Z"
       }
     },
     {
@@ -24978,8 +25351,8 @@
       "side": "over",
       "player": "Keldon Johnson",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.5018784302725914,
       "baseline_probability": null,
       "no_defense_probability": 0.5018784302725914,
@@ -25004,6 +25377,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:52.768915+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.768924+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASKJOHNSON3-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASKJOHNSON3-10",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:36.517301Z"
       }
     },
     {
@@ -25018,8 +25407,8 @@
       "side": "over",
       "player": "Keldon Johnson",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.7946421650371872,
       "baseline_probability": null,
       "no_defense_probability": 0.7946421650371872,
@@ -25044,6 +25433,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:52.805178+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.805186+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASKJOHNSON3-5",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASKJOHNSON3-5",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:27:36.516236Z"
       }
     },
     {
@@ -25058,8 +25463,8 @@
       "side": "over",
       "player": "Julian Champagnie",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.31112773484575784,
       "baseline_probability": null,
       "no_defense_probability": 0.31112773484575784,
@@ -25084,6 +25489,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:52.841895+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.841905+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-15",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:36.514829Z"
       }
     },
     {
@@ -25098,8 +25519,8 @@
       "side": "over",
       "player": "Julian Champagnie",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.5856624846082347,
       "baseline_probability": null,
       "no_defense_probability": 0.5856624846082347,
@@ -25124,6 +25545,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:52.878404+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:52.878413+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-10",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:31.465601Z"
       }
     },
     {
@@ -25138,8 +25575,8 @@
       "side": "over",
       "player": "Julian Champagnie",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.829398344883395,
       "baseline_probability": null,
       "no_defense_probability": 0.829398344883395,
@@ -25164,6 +25601,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:52.915723+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.915733+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-5",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-5",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:27:31.464175Z"
       }
     },
     {
@@ -25178,8 +25631,8 @@
       "side": "over",
       "player": "Stephon Castle",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.4554624410213939,
       "baseline_probability": 0.25,
       "no_defense_probability": 0.4554624410213939,
@@ -25204,6 +25657,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:52.952093+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.952119+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASSCASTLE5-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASSCASTLE5-20",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:27:26.46586Z"
       }
     },
     {
@@ -25218,8 +25687,8 @@
       "side": "over",
       "player": "Stephon Castle",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.6983529699753032,
       "baseline_probability": 0.625,
       "no_defense_probability": 0.6983529699753032,
@@ -25244,6 +25713,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:52.988010+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:52.988020+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASSCASTLE5-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASSCASTLE5-15",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:15:21.111739Z"
       }
     },
     {
@@ -25258,8 +25743,8 @@
       "side": "over",
       "player": "Stephon Castle",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.8636133677712291,
       "baseline_probability": 0.875,
       "no_defense_probability": 0.8636133677712291,
@@ -25284,6 +25769,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:53.024199+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.024208+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASSCASTLE5-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASSCASTLE5-10",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T04:43:21.014178Z"
       }
     },
     {
@@ -25298,8 +25799,8 @@
       "side": "over",
       "player": "Victor Wembanyama",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.3986058323539967,
       "baseline_probability": null,
       "no_defense_probability": 0.3986058323539967,
@@ -25324,6 +25825,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
+      },
+      "last_checked_at": "2026-12-10T04:53:53.060533+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.060545+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-35",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-35",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:29:21.316758Z"
       }
     },
     {
@@ -25338,8 +25855,8 @@
       "side": "over",
       "player": "Victor Wembanyama",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.550493482288679,
       "baseline_probability": 0.6666666666666667,
       "no_defense_probability": 0.550493482288679,
@@ -25364,6 +25881,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
+      },
+      "last_checked_at": "2026-12-10T04:53:53.096930+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.096941+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-30",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-30",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:21:26.017954Z"
       }
     },
     {
@@ -25378,8 +25911,8 @@
       "side": "over",
       "player": "Victor Wembanyama",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.7012137737549695,
       "baseline_probability": 0.8333333333333334,
       "no_defense_probability": 0.7012137737549695,
@@ -25404,6 +25937,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
+      },
+      "last_checked_at": "2026-12-10T04:53:53.133387+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.133397+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-25",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-25",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T04:43:21.013051Z"
       }
     },
     {
@@ -25444,7 +25993,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 3
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:53.246292+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646800",
@@ -25484,7 +26034,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:53.359937+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7647548",
@@ -25524,7 +26075,8 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 2
-      }
+      },
+      "last_checked_at": "2026-12-10T04:53:53.471279+00:00"
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASDHARPER2-30",
@@ -25538,8 +26090,8 @@
       "side": "under",
       "player": "Dylan Harper",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.936796355693758,
       "baseline_probability": null,
       "no_defense_probability": 0.936796355693758,
@@ -25564,6 +26116,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 25
+      },
+      "last_checked_at": "2026-12-10T04:53:53.507470+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.507484+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDHARPER2-30",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDHARPER2-30",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:56.519986Z"
       }
     },
     {
@@ -25578,8 +26146,8 @@
       "side": "under",
       "player": "Cam Spencer",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.8972626987975076,
       "baseline_probability": null,
       "no_defense_probability": 0.8972626987975076,
@@ -25604,6 +26172,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 2
+      },
+      "last_checked_at": "2026-12-10T04:53:53.543150+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.543161+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMCSPENCER24-25",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMCSPENCER24-25",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:28:01.611727Z"
       }
     },
     {
@@ -25618,8 +26202,8 @@
       "side": "under",
       "player": "Kris Murray",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.9482328489833145,
       "baseline_probability": null,
       "no_defense_probability": 0.9482328489833145,
@@ -25644,6 +26228,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:53.579191+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.579201+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMKMURRAY24-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMKMURRAY24-15",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:28:06.058649Z"
       }
     },
     {
@@ -25658,8 +26258,8 @@
       "side": "under",
       "player": "Kris Murray",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.7734663376998041,
       "baseline_probability": null,
       "no_defense_probability": 0.7734663376998041,
@@ -25684,6 +26284,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:53.615052+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.615062+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMKMURRAY24-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMKMURRAY24-10",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:28:01.613008Z"
       }
     },
     {
@@ -25698,8 +26314,8 @@
       "side": "under",
       "player": "Taylor Hendricks",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.8131316955735327,
       "baseline_probability": null,
       "no_defense_probability": 0.8131316955735327,
@@ -25724,6 +26340,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:53.651933+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.651944+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMTHENDRICKS22-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMTHENDRICKS22-15",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:29:36.262791Z"
       }
     },
     {
@@ -25738,8 +26370,8 @@
       "side": "under",
       "player": "Taylor Hendricks",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "loss",
       "model_probability": 0.5725683687727345,
       "baseline_probability": null,
       "no_defense_probability": 0.5725683687727345,
@@ -25764,6 +26396,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-05",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:53.688369+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-10T04:53:53.688380+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-MEMTHENDRICKS22-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-MEMTHENDRICKS22-10",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-09T05:29:36.262251Z"
       }
     },
     {
@@ -25778,8 +26426,8 @@
       "side": "under",
       "player": "Devin Vassell",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.8114265933150587,
       "baseline_probability": null,
       "no_defense_probability": 0.8114265933150587,
@@ -25804,6 +26452,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 3
+      },
+      "last_checked_at": "2026-12-10T04:53:53.725129+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.725139+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASDVASSELL24-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASDVASSELL24-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:41.062736Z"
       }
     },
     {
@@ -25818,8 +26482,8 @@
       "side": "under",
       "player": "Keldon Johnson",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.7756128152567844,
       "baseline_probability": null,
       "no_defense_probability": 0.7756128152567844,
@@ -25844,6 +26508,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 6
+      },
+      "last_checked_at": "2026-12-10T04:53:53.760827+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.760837+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASKJOHNSON3-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASKJOHNSON3-15",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:27:41.060678Z"
       }
     },
     {
@@ -25858,8 +26538,8 @@
       "side": "under",
       "player": "Victor Wembanyama",
       "token": null,
-      "status": "pending",
-      "result": null,
+      "status": "settled",
+      "result": "win",
       "model_probability": 0.7361366102262463,
       "baseline_probability": 0.33333333333333326,
       "no_defense_probability": 0.7361366102262463,
@@ -25884,6 +26564,22 @@
         "recent_weight": 0.5,
         "history_last_date": "2026-12-04",
         "defense_rank": 8
+      },
+      "last_checked_at": "2026-12-10T04:53:53.797331+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-10T04:53:53.797341+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-40",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-40",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-09T05:29:21.321151Z"
       }
     }
   ],
