@@ -2545,7 +2545,7 @@
       "entry_fee_usd": "0.32413",
       "spent_usd": "9.99973",
       "unspent_usd": "0.00027",
-      "last_checked_at": "2026-12-10T04:53:48.195120+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.453940+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673453:over",
@@ -2822,7 +2822,7 @@
       "entry_fee_usd": "0.40307",
       "spent_usd": "9.99987",
       "unspent_usd": "0.00013",
-      "last_checked_at": "2026-12-10T04:53:48.307954+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.469812+00:00"
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASJCHAMPAGNIE30-10:over",
@@ -22935,7 +22935,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 8
       },
-      "last_checked_at": "2026-12-10T04:53:48.531421+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.575223+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646163",
@@ -22976,7 +22976,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:48.649522+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.677993+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646165",
@@ -23017,7 +23017,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:48.672219+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.693934+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646423",
@@ -23058,7 +23058,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 3
       },
-      "last_checked_at": "2026-12-10T04:53:48.791210+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.820285+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646426",
@@ -23099,7 +23099,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 3
       },
-      "last_checked_at": "2026-12-10T04:53:48.907847+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.928554+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646428",
@@ -23140,7 +23140,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:48.929672+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.944138+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646430",
@@ -23181,7 +23181,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:49.047474+00:00"
+      "last_checked_at": "2026-12-11T06:57:34.053046+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646431",
@@ -23222,7 +23222,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:49.158798+00:00"
+      "last_checked_at": "2026-12-11T06:57:34.157352+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646432",
@@ -23263,7 +23263,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:49.269576+00:00"
+      "last_checked_at": "2026-12-11T06:57:34.258703+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646433",
@@ -23304,7 +23304,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:49.382559+00:00"
+      "last_checked_at": "2026-12-11T06:57:34.368206+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646435",
@@ -23345,7 +23345,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:49.515840+00:00"
+      "last_checked_at": "2026-12-11T06:57:34.474527+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646441",
@@ -23386,7 +23386,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 8
       },
-      "last_checked_at": "2026-12-10T04:53:49.629157+00:00"
+      "last_checked_at": "2026-12-11T06:57:34.587176+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646442",
@@ -23427,7 +23427,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 8
       },
-      "last_checked_at": "2026-12-10T04:53:49.743297+00:00"
+      "last_checked_at": "2026-12-11T06:57:34.694014+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646444",
@@ -23468,7 +23468,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 8
       },
-      "last_checked_at": "2026-12-10T04:53:49.856256+00:00"
+      "last_checked_at": "2026-12-11T06:57:34.799816+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646445",
@@ -23509,7 +23509,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 8
       },
-      "last_checked_at": "2026-12-10T04:53:49.965843+00:00"
+      "last_checked_at": "2026-12-11T06:57:34.904147+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646447",
@@ -23550,7 +23550,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 8
       },
-      "last_checked_at": "2026-12-10T04:53:50.086116+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.008497+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646865",
@@ -23591,7 +23591,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:50.196844+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.113055+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646868",
@@ -23632,7 +23632,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:50.312265+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.220993+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646870",
@@ -23673,7 +23673,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:50.426563+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.327816+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646872",
@@ -23714,7 +23714,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 25
       },
-      "last_checked_at": "2026-12-10T04:53:50.539796+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.431777+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7647544",
@@ -23755,7 +23755,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 2
       },
-      "last_checked_at": "2026-12-10T04:53:50.651611+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.535268+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7656069",
@@ -23796,7 +23796,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 3
       },
-      "last_checked_at": "2026-12-10T04:53:50.767946+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.642762+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673443",
@@ -23837,7 +23837,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 4
       },
-      "last_checked_at": "2026-12-10T04:53:50.882403+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.659217+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673445",
@@ -23878,7 +23878,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 4
       },
-      "last_checked_at": "2026-12-10T04:53:50.998899+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.674004+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673447",
@@ -23919,7 +23919,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 4
       },
-      "last_checked_at": "2026-12-10T04:53:51.109745+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.688863+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673451",
@@ -23960,7 +23960,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:51.221957+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.704180+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673453",
@@ -24001,7 +24001,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:51.245058+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.708953+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673455",
@@ -24042,7 +24042,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:51.359616+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.725160+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673457",
@@ -24083,7 +24083,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:51.383453+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.730027+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673461",
@@ -24124,7 +24124,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:51.497384+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.744819+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673463",
@@ -24165,7 +24165,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:51.606431+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.759697+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673465",
@@ -24206,7 +24206,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:51.721445+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.774834+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7673467",
@@ -24247,7 +24247,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:51.833167+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.788136+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7674397",
@@ -24288,7 +24288,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:51.948618+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.804055+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7676330",
@@ -24329,7 +24329,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:52.081737+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.817387+00:00"
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASVWEMBANYAMA1-20",
@@ -25994,7 +25994,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 3
       },
-      "last_checked_at": "2026-12-10T04:53:53.246292+00:00"
+      "last_checked_at": "2026-12-11T06:57:35.926030+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646800",
@@ -26035,7 +26035,7 @@
         "history_last_date": "2026-12-04",
         "defense_rank": 6
       },
-      "last_checked_at": "2026-12-10T04:53:53.359937+00:00"
+      "last_checked_at": "2026-12-11T06:57:36.032768+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7647548",
@@ -26076,7 +26076,7 @@
         "history_last_date": "2026-12-05",
         "defense_rank": 2
       },
-      "last_checked_at": "2026-12-10T04:53:53.471279+00:00"
+      "last_checked_at": "2026-12-11T06:57:36.138933+00:00"
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASDHARPER2-30",
@@ -26580,6 +26580,446 @@
         "outcomePrices": null,
         "settlement_value_dollars": "0.0000",
         "settlement_ts": "2026-12-09T05:29:21.321151Z"
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702026",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500830+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7702026",
+      "side": "over",
+      "player": "Devin Vassell",
+      "token": "870780890999648318439015349464306308601158682248001936783291823941652316160",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.7168581875034863,
+      "baseline_probability": null,
+      "no_defense_probability": 0.7168581875034863,
+      "defense_trial_probability": 0.7085224059781997,
+      "defense_rank": 8,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.67,
+      "threshold": 10,
+      "distribution_evidence": {
+        "bandwidth": 3.6419510914880964,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 32.4,
+        "minutes_last3": 33.0,
+        "minutes_last10": 32.3,
+        "minutes_last20": 31.05,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 8
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702028",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500856+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7702028",
+      "side": "over",
+      "player": "Devin Vassell",
+      "token": "498851881864735726755400759239777241741286218404767577086923253458487214080",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.18302420343821757,
+      "baseline_probability": null,
+      "no_defense_probability": 0.18302420343821757,
+      "defense_trial_probability": 0.17294559414890764,
+      "defense_rank": 8,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.2,
+      "threshold": 20,
+      "distribution_evidence": {
+        "bandwidth": 3.6419510914880964,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 32.4,
+        "minutes_last3": 33.0,
+        "minutes_last10": 32.3,
+        "minutes_last20": 31.05,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 8
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702031",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500865+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7702031",
+      "side": "over",
+      "player": "Stephon Castle",
+      "token": "455527085198155910783086553134780655683172598506621139663040207344900243456",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.4761601104278006,
+      "baseline_probability": null,
+      "no_defense_probability": 0.4761601104278006,
+      "defense_trial_probability": 0.4442736739029453,
+      "defense_rank": 1,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.44,
+      "threshold": 20,
+      "distribution_evidence": {
+        "bandwidth": 3.9834312196797423,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 33.129999999999995,
+        "minutes_last3": 34.0,
+        "minutes_last10": 33.3,
+        "minutes_last20": 30.7,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 1
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702645",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500873+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7702645",
+      "side": "over",
+      "player": "Derrick White",
+      "token": "851656205578264722185333055376478748346158793482493280504550997346513584128",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.7369828430864646,
+      "baseline_probability": null,
+      "no_defense_probability": 0.7369828430864646,
+      "defense_trial_probability": 0.7198245492336605,
+      "defense_rank": 2,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.7,
+      "threshold": 10,
+      "distribution_evidence": {
+        "bandwidth": 3.788333338529827,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 30.636666666666667,
+        "minutes_last3": 31.333333333333332,
+        "minutes_last10": 30.2,
+        "minutes_last20": 29.55,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 2
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702648",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500879+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7702648",
+      "side": "over",
+      "player": "Derrick White",
+      "token": "649754443136988738537021593553630431107906276434388741500792251820667830272",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.059952053843671166,
+      "baseline_probability": null,
+      "no_defense_probability": 0.059952053843671166,
+      "defense_trial_probability": 0.05099540890253606,
+      "defense_rank": 2,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.909,
+      "threshold": 25,
+      "distribution_evidence": {
+        "bandwidth": 3.788333338529827,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 30.636666666666667,
+        "minutes_last3": 31.333333333333332,
+        "minutes_last10": 30.2,
+        "minutes_last20": 29.55,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 2
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702655",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500885+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7702655",
+      "side": "over",
+      "player": "Neemias Queta",
+      "token": "730668567366692969875551119862235411721073836864206162984717553469491249152",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.8325179752849563,
+      "baseline_probability": null,
+      "no_defense_probability": 0.8325179752849563,
+      "defense_trial_probability": 0.8384443318073452,
+      "defense_rank": 25,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.9,
+      "threshold": 5,
+      "distribution_evidence": {
+        "bandwidth": 3.8385120696530124,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 23.806666666666665,
+        "minutes_last3": 23.333333333333332,
+        "minutes_last10": 24.7,
+        "minutes_last20": 23.65,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 25
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702659",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500892+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7702659",
+      "side": "over",
+      "player": "Paul George",
+      "token": "491744610653857001195248165443656965900861164101949588834438929289391898624",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.5949131616860532,
+      "baseline_probability": null,
+      "no_defense_probability": 0.5949131616860532,
+      "defense_trial_probability": 0.5736450144687458,
+      "defense_rank": 3,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.67,
+      "threshold": 15,
+      "distribution_evidence": {
+        "bandwidth": 4.178224878921748,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 32.18333333333333,
+        "minutes_last3": 33.666666666666664,
+        "minutes_last10": 30.7,
+        "minutes_last20": 30.7,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 3
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702663",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500899+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7702663",
+      "side": "over",
+      "player": "Payton Pritchard",
+      "token": "670779752900650721784429336823013856130678115515690349727700867425186611200",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.549917388989142,
+      "baseline_probability": 0.4,
+      "no_defense_probability": 0.549917388989142,
+      "defense_trial_probability": 0.5594907005214128,
+      "defense_rank": 22,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.45,
+      "threshold": 15,
+      "distribution_evidence": {
+        "bandwidth": 3.84572017537896,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 30.193333333333335,
+        "minutes_last3": 30.666666666666668,
+        "minutes_last10": 30.5,
+        "minutes_last20": 28.55,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 22
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702665",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500905+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7702665",
+      "side": "over",
+      "player": "Payton Pritchard",
+      "token": "724398873665033211202943141415734342354997648046802713646086005064325922816",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.11096246037436684,
+      "baseline_probability": 0.4,
+      "no_defense_probability": 0.11096246037436684,
+      "defense_trial_probability": 0.11830656579953719,
+      "defense_rank": 22,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.09,
+      "threshold": 25,
+      "distribution_evidence": {
+        "bandwidth": 3.84572017537896,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 30.193333333333335,
+        "minutes_last3": 30.666666666666668,
+        "minutes_last10": 30.5,
+        "minutes_last20": 28.55,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 22
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7718977",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500910+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7718977",
+      "side": "over",
+      "player": "Paul George",
+      "token": "552981457859969114046389828467712208840956469065945420396360627523220930560",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.04905643340743887,
+      "baseline_probability": null,
+      "no_defense_probability": 0.04905643340743887,
+      "defense_trial_probability": 0.043094687288756324,
+      "defense_rank": 3,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.989,
+      "threshold": 35,
+      "distribution_evidence": {
+        "bandwidth": 4.178224878921748,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 32.18333333333333,
+        "minutes_last3": 33.666666666666664,
+        "minutes_last10": 30.7,
+        "minutes_last20": 30.7,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 3
+      }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7718991",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:53.500916+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "model_id": "challenger_v2.0",
+      "observation_only": true,
+      "venue": "Polymarket",
+      "market_id": "7718991",
+      "side": "over",
+      "player": "Stephon Castle",
+      "token": "822968429164739265327777710284313823374242799368694521323410275548413296640",
+      "status": "pending",
+      "result": null,
+      "model_probability": 0.08481986811909026,
+      "baseline_probability": null,
+      "no_defense_probability": 0.08481986811909026,
+      "defense_trial_probability": 0.07286386045816666,
+      "defense_rank": 1,
+      "defense_snapshot": {
+        "url": "https://hashtagbasketball.com/nba-defense-vs-position",
+        "updated": "2026-12-11",
+        "window": "current full season; points per 48 minutes"
+      },
+      "price": 0.18,
+      "threshold": 30,
+      "distribution_evidence": {
+        "bandwidth": 3.9834312196797423,
+        "effective_n": 53.05732706574081,
+        "projected_minutes": 33.129999999999995,
+        "minutes_last3": 34.0,
+        "minutes_last10": 33.3,
+        "minutes_last20": 30.7,
+        "role_change_flag": false,
+        "history_games": 82,
+        "recent_weight": 0.5,
+        "history_last_date": "2026-12-08",
+        "defense_rank": 1
       }
     }
   ],

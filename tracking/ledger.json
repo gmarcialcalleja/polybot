@@ -13186,7 +13186,7 @@
       "entry_fee_usd": "0.03486",
       "spent_usd": "9.99516",
       "unspent_usd": "0.00484",
-      "last_checked_at": "2026-12-10T04:53:47.698776+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.290319+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646165:over",
@@ -13285,7 +13285,7 @@
       "entry_fee_usd": "0.25334",
       "spent_usd": "9.99734",
       "unspent_usd": "0.00266",
-      "last_checked_at": "2026-12-10T04:53:47.807906+00:00"
+      "last_checked_at": "2026-12-11T06:57:33.396812+00:00"
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASDHARPER2-10:over",
@@ -13490,6 +13490,104 @@
         "settlement_value_dollars": "1.0000",
         "settlement_ts": "2026-12-09T05:15:21.111739Z"
       }
+    },
+    {
+      "key": "2026-12-11:Polymarket:7702665:over",
+      "date": "2026-12-11",
+      "recorded_at": "2026-12-11T06:57:52.385117+00:00",
+      "quote_at": "2026-12-11T06:57:36.164320+00:00",
+      "delivery": "discord_acknowledged",
+      "run_id": "48732359076",
+      "venue": "Polymarket",
+      "market_id": "7702665",
+      "token": "724398873665033211202943141415734342354997648046802713646086005064325922816",
+      "side": "over",
+      "player": "Payton Pritchard",
+      "threshold": 25,
+      "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11?tid=7702665",
+      "model_probability": 0.4,
+      "estimated_roi": 3.251021053094761,
+      "quote_snapshot": {
+        "id": "7702665",
+        "venue": "Polymarket",
+        "side": "over",
+        "outcome": "YES",
+        "player": "Payton Pritchard",
+        "threshold": 25,
+        "token": "724398873665033211202943141415734342354997648046802713646086005064325922816",
+        "no_token": "724398873665033211202943141415734342354997648046802713646086005064325922817",
+        "event": "nba-sas-bos-2026-12-11",
+        "question": "Payton Pritchard: Points O/U 24.5",
+        "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11?tid=7702665",
+        "fee_enabled": true,
+        "fee_schedule": {
+          "exponent": 1,
+          "rate": 0.05,
+          "takerOnly": true,
+          "rebateRate": 0.15
+        },
+        "fee_type": "sports_fees_v3",
+        "price": 0.09,
+        "depth_usd": 17.5338,
+        "timestamp": "2026-12-11T06:45:45.073000+00:00",
+        "shares": 106.27,
+        "fee_usd": 0.43518,
+        "fee_per_share": 0.0040950409334713465,
+        "minimum_shares": 5.0,
+        "fee_rate": 0.05,
+        "fee_exponent": 1,
+        "fee_source": "Gamma market feesEnabled/feeSchedule",
+        "fee_formula": "shares * rate * price * (1-price); USDC rounded to 5 decimals",
+        "fee_assumption": "General taker entry fee; no rebates, broker charges or exit trade modeled.",
+        "edge": 0.3059049590665287,
+        "raw_edge": 0.31000000000000005,
+        "cost_per_share": 0.09409504093347135,
+        "ev_per_dollar": 3.251021053094761,
+        "expected_roi": 3.251021053094761,
+        "win_roi": 9.627552632736903,
+        "fractional_kelly": 0.08441971644071312,
+        "selection_id": "Polymarket:7702665:over",
+        "team": "BOS",
+        "position": "PG",
+        "opponent": "SAS",
+        "position_source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/2027/players?view=players_wl",
+        "defense_rank": 22,
+        "estimate": {
+          "probability": 0.4,
+          "raw_hit_rate": 0.4,
+          "hits": 2,
+          "sample": 5,
+          "current_games": 23,
+          "current_weight": 1.0,
+          "baseline_hit_rate": null,
+          "baseline_sample": 25,
+          "minutes_proxy": 29.2,
+          "notes": [
+            "ESPN game logs; usage estimated from box scores and team totals (rounded player minutes).",
+            "Minutes eligibility uses last 5 games, not a confirmed minutes projection.",
+            "Historical opponents classified by today's DvP snapshot."
+          ]
+        },
+        "stats_profile": "https://www.espn.com/nba/player/_/id/4066354/payton-pritchard",
+        "stats_provider": "ESPN",
+        "usage": 0.2113731942423916,
+        "prior_usage": 0.2147541049381786,
+        "game_log_sources": [
+          "ESPN regular-season game logs 2027",
+          "ESPN regular-season game logs 2026"
+        ],
+        "defender_context": null
+      },
+      "status": "pending",
+      "result": null,
+      "payout_usd": null,
+      "net_profit_usd": null,
+      "budget_usd": "10.00",
+      "shares": "106.27",
+      "entry_price": "0.09",
+      "entry_fee_usd": "0.43518",
+      "spent_usd": "9.99948",
+      "unspent_usd": "0.00052"
     }
   ]
 }

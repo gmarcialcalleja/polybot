@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:53:55.038130+00:00",
+  "updated_at": "2026-12-11T06:57:53.522790+00:00",
   "started_at": "2026-12-06T06:58:43.605817+00:00",
   "paper_only": true,
   "model_id": "challenger_v2.0",
@@ -471,7 +471,7 @@
     "defense_trial_max_mean_change": 0.03,
     "active_defense_coefficient": 0
   },
-  "observation_count": 419,
+  "observation_count": 430,
   "prospective_all": {
     "count": 377,
     "mean_predicted": 0.5585540417251723,
