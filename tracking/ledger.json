@@ -13186,7 +13186,7 @@
       "entry_fee_usd": "0.03486",
       "spent_usd": "9.99516",
       "unspent_usd": "0.00484",
-      "last_checked_at": "2026-12-13T05:30:00.335109+00:00"
+      "last_checked_at": "2026-12-14T04:49:30.446576+00:00"
     },
     {
       "key": "2026-12-08:Polymarket:7646165:over",
@@ -13285,7 +13285,7 @@
       "entry_fee_usd": "0.25334",
       "spent_usd": "9.99734",
       "unspent_usd": "0.00266",
-      "last_checked_at": "2026-12-13T05:30:00.348062+00:00"
+      "last_checked_at": "2026-12-14T04:49:30.987990+00:00"
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASDHARPER2-10:over",
@@ -13588,7 +13588,7 @@
       "entry_fee_usd": "0.43518",
       "spent_usd": "9.99948",
       "unspent_usd": "0.00052",
-      "last_checked_at": "2026-12-13T05:30:00.358023+00:00"
+      "last_checked_at": "2026-12-14T04:49:31.525182+00:00"
     },
     {
       "key": "2026-12-12:Polymarket:7757546:over",
@@ -14196,17 +14196,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99843",
       "budget_usd": "10.00",
       "shares": "17.47",
       "entry_price": "0.56",
       "entry_fee_usd": "0.21523",
       "spent_usd": "9.99843",
       "unspent_usd": "0.00157",
-      "last_checked_at": "2026-12-13T05:30:00.781395+00:00"
+      "last_checked_at": "2026-12-14T04:49:31.680007+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-14T04:49:31.680032+00:00",
+      "settlement_source": "https://gamma-api.polymarket.com/markets/7761047",
+      "settlement_evidence": {
+        "id": "7761047",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null
+      }
     },
     {
       "key": "2026-12-12:Polymarket:7757769:under",
@@ -14780,17 +14795,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "12",
+      "net_profit_usd": "2.6112",
       "budget_usd": "10.00",
       "shares": "12",
       "entry_price": "0.77",
       "entry_fee_usd": "0.1488",
       "spent_usd": "9.3888",
       "unspent_usd": "0.6112",
-      "last_checked_at": "2026-12-13T05:30:01.145765+00:00"
+      "last_checked_at": "2026-12-14T04:49:31.935712+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-14T04:49:31.935738+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC12ATLPOR-PORSHENDERSON00-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC12ATLPOR-PORSHENDERSON00-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-13T05:34:05.378641Z"
+      }
     },
     {
       "key": "2026-12-12:Kalshi:KXNBAPTS-26DEC12NYKMIA-MIAKTHOMPSON11-15:under",
@@ -14998,16 +15028,32 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "15.34",
+      "net_profit_usd": "5.34568",
       "budget_usd": "10.00",
       "shares": "15.34",
       "entry_price": "0.64",
       "entry_fee_usd": "0.17672",
       "spent_usd": "9.99432",
-      "unspent_usd": "0.00568"
+      "unspent_usd": "0.00568",
+      "last_checked_at": "2026-12-14T04:49:32.086711+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-14T04:49:32.086735+00:00",
+      "settlement_source": "https://gamma-api.polymarket.com/markets/7784541",
+      "settlement_evidence": {
+        "id": "7784541",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null
+      }
     },
     {
       "key": "2026-12-13:Polymarket:7784664:over",
@@ -15097,16 +15143,32 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99856",
       "budget_usd": "10.00",
       "shares": "48.07",
       "entry_price": "0.2",
       "entry_fee_usd": "0.38456",
       "spent_usd": "9.99856",
-      "unspent_usd": "0.00144"
+      "unspent_usd": "0.00144",
+      "last_checked_at": "2026-12-14T04:49:32.237855+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-14T04:49:32.237879+00:00",
+      "settlement_source": "https://gamma-api.polymarket.com/markets/7784664",
+      "settlement_evidence": {
+        "id": "7784664",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null
+      }
     },
     {
       "key": "2026-12-13:Polymarket:7784666:over",
@@ -15196,16 +15258,32 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99961",
       "budget_usd": "10.00",
       "shares": "95.69",
       "entry_price": "0.1",
       "entry_fee_usd": "0.43061",
       "spent_usd": "9.99961",
-      "unspent_usd": "0.00039"
+      "unspent_usd": "0.00039",
+      "last_checked_at": "2026-12-14T04:49:32.391648+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-14T04:49:32.391672+00:00",
+      "settlement_source": "https://gamma-api.polymarket.com/markets/7784666",
+      "settlement_evidence": {
+        "id": "7784666",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": "resolved",
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null
+      }
     },
     {
       "key": "2026-12-13:Kalshi:KXNBAPTS-26DEC13TOROKC-TORSBARNES4-25:over",
@@ -15282,16 +15360,32 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0",
+      "net_profit_usd": "-9.8539",
       "budget_usd": "10.00",
       "shares": "18",
       "entry_price": "0.53",
       "entry_fee_usd": "0.3139",
       "spent_usd": "9.8539",
-      "unspent_usd": "0.1461"
+      "unspent_usd": "0.1461",
+      "last_checked_at": "2026-12-14T04:49:32.461634+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-14T04:49:32.461661+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC13TOROKC-TORSBARNES4-25",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC13TOROKC-TORSBARNES4-25",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-13T23:22:00.324431Z"
+      }
     },
     {
       "key": "2026-12-13:Kalshi:KXNBAPTS-26DEC13TOROKC-TORRBARRETT9-15:over",
@@ -15369,16 +15463,32 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "15",
+      "net_profit_usd": "5.1580",
       "budget_usd": "10.00",
       "shares": "15",
       "entry_price": "0.64",
       "entry_fee_usd": "0.2420",
       "spent_usd": "9.8420",
-      "unspent_usd": "0.1580"
+      "unspent_usd": "0.1580",
+      "last_checked_at": "2026-12-14T04:49:32.530049+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-14T04:49:32.530076+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC13TOROKC-TORRBARRETT9-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC13TOROKC-TORRBARRETT9-15",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-13T23:13:35.381538Z"
+      }
     },
     {
       "key": "2026-12-13:Kalshi:KXNBAPTS-26DEC13DETIND-DETDROBINSON55-20:under",
@@ -15478,16 +15588,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "11",
+      "net_profit_usd": "1.3429",
       "budget_usd": "10.00",
       "shares": "11",
       "entry_price": "0.87",
       "entry_fee_usd": "0.0871",
       "spent_usd": "9.6571",
-      "unspent_usd": "0.3429"
+      "unspent_usd": "0.3429",
+      "last_checked_at": "2026-12-14T04:49:32.600021+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-14T04:49:32.600047+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC13DETIND-DETDROBINSON55-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC13DETIND-DETDROBINSON55-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-14T00:35:50.62338Z"
+      }
     },
     {
       "key": "2026-12-13:Kalshi:KXNBAPTS-26DEC13DETIND-INDPSIAKAM43-30:under",
@@ -15598,16 +15724,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "10",
+      "net_profit_usd": "0.5605",
       "budget_usd": "10.00",
       "shares": "10",
       "entry_price": "0.94",
       "entry_fee_usd": "0.0395",
       "spent_usd": "9.4395",
-      "unspent_usd": "0.5605"
+      "unspent_usd": "0.5605",
+      "last_checked_at": "2026-12-14T04:49:32.669518+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-14T04:49:32.669543+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC13DETIND-INDPSIAKAM43-30",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC13DETIND-INDPSIAKAM43-30",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-14T00:41:45.373624Z"
+      }
     },
     {
       "key": "2026-12-13:Kalshi:KXNBAPTS-26DEC13DETIND-INDANEMBHARD2-20:under",
@@ -15718,16 +15860,32 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "10",
+      "net_profit_usd": "0.5605",
       "budget_usd": "10.00",
       "shares": "10",
       "entry_price": "0.94",
       "entry_fee_usd": "0.0395",
       "spent_usd": "9.4395",
-      "unspent_usd": "0.5605"
+      "unspent_usd": "0.5605",
+      "last_checked_at": "2026-12-14T04:49:32.738867+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-14T04:49:32.738892+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC13DETIND-INDANEMBHARD2-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC13DETIND-INDANEMBHARD2-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-14T00:41:55.324613Z"
+      }
     }
   ]
 }
