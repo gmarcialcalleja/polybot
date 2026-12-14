@@ -44,8 +44,9 @@ def load():
 
 
 def settle(data, http):
-    ledger.settle(data, http)
-    ledger.settle({'bets': data['observations']}, http)
+    fetched = {}
+    ledger.settle(data, http, fetched)
+    ledger.settle({'bets': data['observations']}, http, fetched)
 
 
 def record(data, report):

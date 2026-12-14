@@ -13176,17 +13176,53 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99516",
       "budget_usd": "10.00",
       "shares": "10.71",
       "entry_price": "0.93",
       "entry_fee_usd": "0.03486",
       "spent_usd": "9.99516",
       "unspent_usd": "0.00484",
-      "last_checked_at": "2026-12-14T04:49:30.446576+00:00"
+      "last_checked_at": "2026-12-14T23:14:24.934660+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-14T23:14:24.934900+00:00",
+      "settlement_source": "https://clob.polymarket.com/markets/0x0137762492664fc0f0b4b6f99906349165000000000000000000000000000000",
+      "settlement_evidence": {
+        "id": "7646428",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": null,
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null,
+        "settlement_adapter": "clob_confirmed_winner_v1",
+        "settlement_sources": {
+          "gamma": "https://gamma-api.polymarket.com/markets/7646428",
+          "clob": "https://clob.polymarket.com/markets/0x0137762492664fc0f0b4b6f99906349165000000000000000000000000000000"
+        },
+        "clob_resolution": {
+          "condition_id": "0x0137762492664fc0f0b4b6f99906349165000000000000000000000000000000",
+          "closed": true,
+          "tokens": [
+            {
+              "token_id": "550304829190761939482517009212360361877878618581104716025215117438046175232",
+              "outcome": "Yes",
+              "winner": false
+            },
+            {
+              "token_id": "550304829190761939482517009212360361877878618581104716025215117438046175233",
+              "outcome": "No",
+              "winner": true
+            }
+          ]
+        }
+      }
     },
     {
       "key": "2026-12-08:Polymarket:7646165:over",
@@ -13275,17 +13311,53 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "20.30",
+      "net_profit_usd": "10.30266",
       "budget_usd": "10.00",
       "shares": "20.30",
       "entry_price": "0.48",
       "entry_fee_usd": "0.25334",
       "spent_usd": "9.99734",
       "unspent_usd": "0.00266",
-      "last_checked_at": "2026-12-14T04:49:30.987990+00:00"
+      "last_checked_at": "2026-12-14T23:14:25.115808+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-14T23:14:25.115905+00:00",
+      "settlement_source": "https://clob.polymarket.com/markets/0x01f1b778a410ac064b1720224f253b7b44000000000000000000000000000000",
+      "settlement_evidence": {
+        "id": "7646165",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": null,
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null,
+        "settlement_adapter": "clob_confirmed_winner_v1",
+        "settlement_sources": {
+          "gamma": "https://gamma-api.polymarket.com/markets/7646165",
+          "clob": "https://clob.polymarket.com/markets/0x01f1b778a410ac064b1720224f253b7b44000000000000000000000000000000"
+        },
+        "clob_resolution": {
+          "condition_id": "0x01f1b778a410ac064b1720224f253b7b44000000000000000000000000000000",
+          "closed": true,
+          "tokens": [
+            {
+              "token_id": "879389263247994027772870813651862467035267671936125550499175898636739411968",
+              "outcome": "Yes",
+              "winner": true
+            },
+            {
+              "token_id": "879389263247994027772870813651862467035267671936125550499175898636739411969",
+              "outcome": "No",
+              "winner": false
+            }
+          ]
+        }
+      }
     },
     {
       "key": "2026-12-08:Kalshi:KXNBAPTS-26DEC08SASMEM-SASDHARPER2-10:over",
@@ -13578,17 +13650,53 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99948",
       "budget_usd": "10.00",
       "shares": "106.27",
       "entry_price": "0.09",
       "entry_fee_usd": "0.43518",
       "spent_usd": "9.99948",
       "unspent_usd": "0.00052",
-      "last_checked_at": "2026-12-14T04:49:31.525182+00:00"
+      "last_checked_at": "2026-12-14T23:14:25.290353+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-14T23:14:25.290423+00:00",
+      "settlement_source": "https://clob.polymarket.com/markets/0x0199fec793d6a27942c2d3a8d7e3d8cca4000000000000000000000000000000",
+      "settlement_evidence": {
+        "id": "7702665",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": null,
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null,
+        "settlement_adapter": "clob_confirmed_winner_v1",
+        "settlement_sources": {
+          "gamma": "https://gamma-api.polymarket.com/markets/7702665",
+          "clob": "https://clob.polymarket.com/markets/0x0199fec793d6a27942c2d3a8d7e3d8cca4000000000000000000000000000000"
+        },
+        "clob_resolution": {
+          "condition_id": "0x0199fec793d6a27942c2d3a8d7e3d8cca4000000000000000000000000000000",
+          "closed": true,
+          "tokens": [
+            {
+              "token_id": "724398873665033211202943141415734342354997648046802713646086005064325922816",
+              "outcome": "Yes",
+              "winner": false
+            },
+            {
+              "token_id": "724398873665033211202943141415734342354997648046802713646086005064325922817",
+              "outcome": "No",
+              "winner": true
+            }
+          ]
+        }
+      }
     },
     {
       "key": "2026-12-12:Polymarket:7757546:over",

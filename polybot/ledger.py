@@ -11,6 +11,7 @@ from . import kalshi, markets
 from .http import SourceError
 from .evaluation import calibration
 from .report import recommendations
+from .settlement import polymarket_settlement
 
 LEDGER = Path('tracking/ledger.json')
 PERFORMANCE = Path('tracking/performance.json')
@@ -110,8 +111,15 @@ def record(data, section, report, delivery='discord_acknowledged'):
 def payout_for(bet, market):
     """Return final per-share payout, or None while open/disputed/unsupported."""
     if bet['venue'] == 'Polymarket':
-        if (market.get('closed') is not True or market.get('umaResolutionStatus') != 'resolved'
-                or str(market.get('id')) != str(bet['market_id'])):
+        if market.get('closed') is not True or str(market.get('id')) != str(bet['market_id']):
+            return None
+        status = market.get('umaResolutionStatus')
+        if status in (None, '') and market.get('_confirmed_token_payouts') is not None:
+            token = bet.get('token')
+            if token not in market['_confirmed_token_payouts']:
+                raise ValueError('Saved token not matched to confirmed CLOB settlement')
+            return number(market['_confirmed_token_payouts'][token])
+        if status != 'resolved':
             return None
         labels = markets.array(market.get('outcomes'))
         prices = [number(p) for p in markets.array(market.get('outcomePrices'))]
@@ -138,9 +146,10 @@ def payout_for(bet, market):
     return 1-yes if bet['side'] == 'under' else yes
 
 
-def settle(data, http):
+def settle(data, http, fetched=None):
     """Pending outcomes are retried daily. Missing responses never become losses."""
-    fetched = {}
+    if fetched is None:
+        fetched = {}
     for bet in data['bets']:
         if bet['status'] != 'pending':
             continue
@@ -151,7 +160,12 @@ def settle(data, http):
                        else kalshi.BASE + f"/markets/{bet['market_id']}")
                 try:
                     response = http.json(url)
-                    fetched[key] = (response if bet['venue'] == 'Polymarket' else response['market'], url)
+                    if bet['venue'] == 'Polymarket':
+                        if str(response.get('id')) != str(bet['market_id']):
+                            raise SourceError('Polymarket: settlement market ID mismatch')
+                        fetched[key] = polymarket_settlement(http, response, url)
+                    else:
+                        fetched[key] = (response['market'], url)
                 except SourceError as exc:
                     fetched[key] = exc
             if isinstance(fetched[key], Exception):
@@ -172,7 +186,8 @@ def settle(data, http):
                        settlement_source=url,
                        settlement_evidence={k: market.get(k) for k in
                            ('id', 'ticker', 'status', 'result', 'closed', 'umaResolutionStatus',
-                            'outcomes', 'outcomePrices', 'settlement_value_dollars', 'settlement_ts')})
+                            'outcomes', 'outcomePrices', 'settlement_value_dollars', 'settlement_ts',
+                            'settlement_adapter', 'settlement_sources', 'clob_resolution')})
         except (SourceError, KeyError, TypeError, ValueError, ArithmeticError, StopIteration) as exc:
             bet['settlement_error'] = str(exc)
             bet['last_checked_at'] = now()
