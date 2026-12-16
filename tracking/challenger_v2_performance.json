@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-15T11:11:13.703779+00:00",
+  "updated_at": "2026-12-16T06:55:52.378857+00:00",
   "started_at": "2026-12-06T06:58:43.605817+00:00",
   "paper_only": true,
   "model_id": "challenger_v2.0",
   "overall": {
     "calibration": {
-      "count": 22,
-      "mean_predicted": 0.591817681468145,
-      "observed_win_rate": 0.2727272727272727,
-      "brier_score": 0.2772785540386875,
-      "log_loss": 0.7781843737064623,
+      "count": 26,
+      "mean_predicted": 0.5751755850069669,
+      "observed_win_rate": 0.38461538461538464,
+      "brier_score": 0.27592811712345267,
+      "log_loss": 0.7708383152903566,
       "bins": [
         {
           "lower": 0.0,
@@ -28,9 +28,9 @@
         {
           "lower": 0.4,
           "upper": 0.6,
-          "count": 10,
-          "mean_predicted": 0.5248265075698013,
-          "observed_win_rate": 0.2
+          "count": 14,
+          "mean_predicted": 0.5130600923985685,
+          "observed_win_rate": 0.42857142857142855
         },
         {
           "lower": 0.6,
@@ -49,30 +49,30 @@
       ],
       "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
     },
-    "recommendations": 26,
-    "settled": 22,
-    "wins": 6,
+    "recommendations": 29,
+    "settled": 26,
+    "wins": 10,
     "losses": 16,
     "partial_settlements": 0,
-    "pending": 4,
+    "pending": 3,
     "unpriced": 0,
     "settlement_errors": 0,
-    "accuracy": 0.2727272727272727,
-    "settled_spent_usd": 215.76454,
-    "net_profit_usd": -101.42454,
-    "net_roi": -0.4700704758993299,
-    "settled_budget_usd": 220,
-    "budget_roi": -0.4610206363636364,
-    "pending_spent_usd": 39.62159
+    "accuracy": 0.38461538461538464,
+    "settled_spent_usd": 255.38613,
+    "net_profit_usd": -19.05613,
+    "net_roi": -0.07461693397366569,
+    "settled_budget_usd": 260,
+    "budget_roi": -0.0732928076923077,
+    "pending_spent_usd": 29.59609
   },
   "by_exchange": {
     "Polymarket": {
       "calibration": {
-        "count": 7,
-        "mean_predicted": 0.5830533900282961,
-        "observed_win_rate": 0.14285714285714285,
-        "brier_score": 0.2936132631623799,
-        "log_loss": 0.8327514622548541,
+        "count": 9,
+        "mean_predicted": 0.5609624265710051,
+        "observed_win_rate": 0.3333333333333333,
+        "brier_score": 0.28803269670177567,
+        "log_loss": 0.8100144693097254,
         "bins": [
           {
             "lower": 0.0,
@@ -91,9 +91,9 @@
           {
             "lower": 0.4,
             "upper": 0.6,
-            "count": 2,
-            "mean_predicted": 0.537001278754012,
-            "observed_win_rate": 0.0
+            "count": 4,
+            "mean_predicted": 0.5103226666122493,
+            "observed_win_rate": 0.5
           },
           {
             "lower": 0.6,
@@ -112,29 +112,29 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 9,
-      "settled": 7,
-      "wins": 1,
+      "recommendations": 11,
+      "settled": 9,
+      "wins": 3,
       "losses": 6,
       "partial_settlements": 0,
       "pending": 2,
       "unpriced": 0,
       "settlement_errors": 0,
-      "accuracy": 0.14285714285714285,
-      "settled_spent_usd": 69.98174,
-      "net_profit_usd": -54.64174,
-      "net_roi": -0.7807999629617669,
-      "settled_budget_usd": 70,
-      "budget_roi": -0.7805962857142857,
-      "pending_spent_usd": 19.99729
+      "accuracy": 0.3333333333333333,
+      "settled_spent_usd": 89.97903,
+      "net_profit_usd": -14.64903,
+      "net_roi": -0.16280493354951703,
+      "settled_budget_usd": 90,
+      "budget_roi": -0.162767,
+      "pending_spent_usd": 19.99379
     },
     "Kalshi": {
       "calibration": {
-        "count": 15,
-        "mean_predicted": 0.5959076841400746,
-        "observed_win_rate": 0.3333333333333333,
-        "brier_score": 0.26965568978096444,
-        "log_loss": 0.7527197323838796,
+        "count": 17,
+        "mean_predicted": 0.5827001982965936,
+        "observed_win_rate": 0.4117647058823529,
+        "brier_score": 0.2695198102878699,
+        "log_loss": 0.7500979984565731,
         "bins": [
           {
             "lower": 0.0,
@@ -153,9 +153,9 @@
           {
             "lower": 0.4,
             "upper": 0.6,
-            "count": 8,
-            "mean_predicted": 0.5217828147737485,
-            "observed_win_rate": 0.25
+            "count": 10,
+            "mean_predicted": 0.5141550627130962,
+            "observed_win_rate": 0.4
           },
           {
             "lower": 0.6,
@@ -174,31 +174,31 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 17,
-      "settled": 15,
-      "wins": 5,
+      "recommendations": 18,
+      "settled": 17,
+      "wins": 7,
       "losses": 10,
       "partial_settlements": 0,
-      "pending": 2,
+      "pending": 1,
       "unpriced": 0,
       "settlement_errors": 0,
-      "accuracy": 0.3333333333333333,
-      "settled_spent_usd": 145.7828,
-      "net_profit_usd": -46.7828,
-      "net_roi": -0.3209075419048063,
-      "settled_budget_usd": 150,
-      "budget_roi": -0.31188533333333335,
-      "pending_spent_usd": 19.6243
+      "accuracy": 0.4117647058823529,
+      "settled_spent_usd": 165.4071,
+      "net_profit_usd": -4.4071,
+      "net_roi": -0.026643959056171108,
+      "settled_budget_usd": 170,
+      "budget_roi": -0.025924117647058823,
+      "pending_spent_usd": 9.6023
     }
   },
   "by_side": {
     "over": {
       "calibration": {
-        "count": 18,
-        "mean_predicted": 0.5859846557099542,
-        "observed_win_rate": 0.2777777777777778,
-        "brier_score": 0.285076789947154,
-        "log_loss": 0.8034100533134023,
+        "count": 22,
+        "mean_predicted": 0.5673772736664147,
+        "observed_win_rate": 0.4090909090909091,
+        "brier_score": 0.28206295797306435,
+        "log_loss": 0.7901418607112881,
         "bins": [
           {
             "lower": 0.0,
@@ -217,9 +217,9 @@
           {
             "lower": 0.4,
             "upper": 0.6,
-            "count": 9,
-            "mean_predicted": 0.5385824356579865,
-            "observed_win_rate": 0.2222222222222222
+            "count": 13,
+            "mean_predicted": 0.5216783183695249,
+            "observed_win_rate": 0.46153846153846156
           },
           {
             "lower": 0.6,
@@ -238,21 +238,21 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 22,
-      "settled": 18,
-      "wins": 5,
+      "recommendations": 24,
+      "settled": 22,
+      "wins": 9,
       "losses": 13,
       "partial_settlements": 0,
-      "pending": 4,
+      "pending": 2,
       "unpriced": 0,
       "settlement_errors": 0,
-      "accuracy": 0.2777777777777778,
-      "settled_spent_usd": 177.04154,
-      "net_profit_usd": -75.70154,
-      "net_roi": -0.4275919651399327,
-      "settled_budget_usd": 180,
-      "budget_roi": -0.42056411111111114,
-      "pending_spent_usd": 39.62159
+      "accuracy": 0.4090909090909091,
+      "settled_spent_usd": 216.66313,
+      "net_profit_usd": 6.66687,
+      "net_roi": 0.030770671502807146,
+      "settled_budget_usd": 220,
+      "budget_roi": 0.030303954545454547,
+      "pending_spent_usd": 19.99379
     },
     "under": {
       "calibration": {
@@ -300,12 +300,12 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 4,
+      "recommendations": 5,
       "settled": 4,
       "wins": 1,
       "losses": 3,
       "partial_settlements": 0,
-      "pending": 0,
+      "pending": 1,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": 0.25,
@@ -314,7 +314,7 @@
       "net_roi": -0.6642822095395501,
       "settled_budget_usd": 40,
       "budget_roi": -0.643075,
-      "pending_spent_usd": 0.0
+      "pending_spent_usd": 9.6023
     }
   },
   "by_day": {
@@ -568,6 +568,68 @@
     },
     "2026-12-15": {
       "calibration": {
+        "count": 4,
+        "mean_predicted": 0.48364405447048675,
+        "observed_win_rate": 1.0,
+        "brier_score": 0.2685007140896609,
+        "log_loss": 0.7304349940017746,
+        "bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "count": 0,
+            "mean_predicted": null,
+            "observed_win_rate": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "count": 0,
+            "mean_predicted": null,
+            "observed_win_rate": null
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6,
+            "count": 4,
+            "mean_predicted": 0.48364405447048675,
+            "observed_win_rate": 1.0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.8,
+            "count": 0,
+            "mean_predicted": null,
+            "observed_win_rate": null
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "count": 0,
+            "mean_predicted": null,
+            "observed_win_rate": null
+          }
+        ],
+        "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
+      },
+      "recommendations": 4,
+      "settled": 4,
+      "wins": 4,
+      "losses": 0,
+      "partial_settlements": 0,
+      "pending": 0,
+      "unpriced": 0,
+      "settlement_errors": 0,
+      "accuracy": 1.0,
+      "settled_spent_usd": 39.62159,
+      "net_profit_usd": 82.36841,
+      "net_roi": 2.0788769456248475,
+      "settled_budget_usd": 40,
+      "budget_roi": 2.05921025,
+      "pending_spent_usd": 0.0
+    },
+    "2026-12-16": {
+      "calibration": {
         "count": 0,
         "mean_predicted": null,
         "observed_win_rate": null,
@@ -612,12 +674,12 @@
         ],
         "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
       },
-      "recommendations": 4,
+      "recommendations": 3,
       "settled": 0,
       "wins": 0,
       "losses": 0,
       "partial_settlements": 0,
-      "pending": 4,
+      "pending": 3,
       "unpriced": 0,
       "settlement_errors": 0,
       "accuracy": null,
@@ -626,7 +688,7 @@
       "net_roi": null,
       "settled_budget_usd": 0,
       "budget_roi": null,
-      "pending_spent_usd": 39.62159
+      "pending_spent_usd": 29.59609
     }
   },
   "protocol": {
@@ -657,66 +719,66 @@
     "defense_trial_max_mean_change": 0.03,
     "active_defense_coefficient": 0
   },
-  "observation_count": 1079,
+  "observation_count": 1310,
   "prospective_all": {
-    "count": 965,
-    "mean_predicted": 0.5330614535690682,
-    "observed_win_rate": 0.5658031088082901,
-    "brier_score": 0.18358175319287853,
-    "log_loss": 0.5434331539848067,
+    "count": 1028,
+    "mean_predicted": 0.5426534186790655,
+    "observed_win_rate": 0.5826848249027238,
+    "brier_score": 0.17845436465821266,
+    "log_loss": 0.5309288472388901,
     "bins": [
       {
         "lower": 0.0,
         "upper": 0.2,
-        "count": 161,
-        "mean_predicted": 0.093433489409393,
-        "observed_win_rate": 0.12422360248447205
+        "count": 164,
+        "mean_predicted": 0.09409587383069463,
+        "observed_win_rate": 0.12195121951219512
       },
       {
         "lower": 0.2,
         "upper": 0.4,
-        "count": 137,
-        "mean_predicted": 0.31638647196817044,
-        "observed_win_rate": 0.4233576642335766
+        "count": 141,
+        "mean_predicted": 0.3168781065451818,
+        "observed_win_rate": 0.41134751773049644
       },
       {
         "lower": 0.4,
         "upper": 0.6,
-        "count": 224,
-        "mean_predicted": 0.5084440399441452,
-        "observed_win_rate": 0.5580357142857143
+        "count": 237,
+        "mean_predicted": 0.5087674178352104,
+        "observed_win_rate": 0.5780590717299579
       },
       {
         "lower": 0.6,
         "upper": 0.8,
-        "count": 259,
-        "mean_predicted": 0.702743607950945,
-        "observed_win_rate": 0.6911196911196911
+        "count": 278,
+        "mean_predicted": 0.7032336307858157,
+        "observed_win_rate": 0.7050359712230215
       },
       {
         "lower": 0.8,
         "upper": 1.0,
-        "count": 184,
-        "mean_predicted": 0.870187526265304,
-        "observed_win_rate": 0.8913043478260869
+        "count": 208,
+        "mean_predicted": 0.8733622629114094,
+        "observed_win_rate": 0.9038461538461539
       }
     ],
     "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
   },
   "matched_all": {
     "baseline": {
-      "count": 155,
-      "mean_predicted": 0.5695146320857555,
-      "observed_win_rate": 0.5870967741935483,
-      "brier_score": 0.2536045220921362,
-      "log_loss": 1.3559633728686356,
+      "count": 173,
+      "mean_predicted": 0.5878505468015534,
+      "observed_win_rate": 0.6127167630057804,
+      "brier_score": 0.23575926671787897,
+      "log_loss": 1.2418444433162097,
       "bins": [
         {
           "lower": 0.0,
           "upper": 0.2,
-          "count": 23,
-          "mean_predicted": 0.07606970324361628,
-          "observed_win_rate": 0.391304347826087
+          "count": 24,
+          "mean_predicted": 0.07290013227513227,
+          "observed_win_rate": 0.375
         },
         {
           "lower": 0.2,
@@ -728,33 +790,33 @@
         {
           "lower": 0.4,
           "upper": 0.6,
-          "count": 27,
-          "mean_predicted": 0.4791521030409919,
-          "observed_win_rate": 0.5555555555555556
+          "count": 30,
+          "mean_predicted": 0.4826654641654642,
+          "observed_win_rate": 0.5666666666666667
         },
         {
           "lower": 0.6,
           "upper": 0.8,
-          "count": 31,
-          "mean_predicted": 0.6939218097537078,
-          "observed_win_rate": 0.4838709677419355
+          "count": 36,
+          "mean_predicted": 0.684051717129185,
+          "observed_win_rate": 0.5277777777777778
         },
         {
           "lower": 0.8,
           "upper": 1.0,
-          "count": 49,
-          "mean_predicted": 0.9198721684039355,
-          "observed_win_rate": 0.8163265306122449
+          "count": 58,
+          "mean_predicted": 0.9282753451383896,
+          "observed_win_rate": 0.8448275862068966
         }
       ],
       "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
     },
     "challenger": {
-      "count": 155,
-      "mean_predicted": 0.5306818256818734,
-      "observed_win_rate": 0.5870967741935483,
-      "brier_score": 0.21701134202371988,
-      "log_loss": 0.6247666790914068,
+      "count": 173,
+      "mean_predicted": 0.5519876005996711,
+      "observed_win_rate": 0.6127167630057804,
+      "brier_score": 0.20400757231132308,
+      "log_loss": 0.5919224706333238,
       "bins": [
         {
           "lower": 0.0,
@@ -766,30 +828,30 @@
         {
           "lower": 0.2,
           "upper": 0.4,
-          "count": 25,
-          "mean_predicted": 0.33079231012400767,
-          "observed_win_rate": 0.56
+          "count": 27,
+          "mean_predicted": 0.3310089235079939,
+          "observed_win_rate": 0.5185185185185185
         },
         {
           "lower": 0.4,
           "upper": 0.6,
-          "count": 45,
-          "mean_predicted": 0.4964315915250792,
-          "observed_win_rate": 0.5555555555555556
+          "count": 49,
+          "mean_predicted": 0.4999804142019388,
+          "observed_win_rate": 0.5918367346938775
         },
         {
           "lower": 0.6,
           "upper": 0.8,
-          "count": 36,
-          "mean_predicted": 0.7036207933404234,
-          "observed_win_rate": 0.6111111111111112
+          "count": 40,
+          "mean_predicted": 0.7067455977780088,
+          "observed_win_rate": 0.625
         },
         {
           "lower": 0.8,
           "upper": 1.0,
-          "count": 28,
-          "mean_predicted": 0.8739343601328237,
-          "observed_win_rate": 0.8928571428571429
+          "count": 36,
+          "mean_predicted": 0.8872724110284612,
+          "observed_win_rate": 0.9166666666666666
         }
       ],
       "note": "Binary final outcomes only; partial/unresolved excluded. Brier/log loss measure overall probability quality, not calibration alone."
