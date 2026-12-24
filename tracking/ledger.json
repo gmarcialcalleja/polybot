@@ -26755,16 +26755,53 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99843",
       "budget_usd": "10.00",
       "shares": "17.47",
       "entry_price": "0.56",
       "entry_fee_usd": "0.21523",
       "spent_usd": "9.99843",
-      "unspent_usd": "0.00157"
+      "unspent_usd": "0.00157",
+      "last_checked_at": "2026-12-24T19:46:08.809641+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-24T19:46:08.809685+00:00",
+      "settlement_source": "https://clob.polymarket.com/markets/0x01be251d44729f3d3051ef090ea4670262000000000000000000000000000000",
+      "settlement_evidence": {
+        "id": "7996333",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": null,
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null,
+        "settlement_adapter": "clob_confirmed_winner_v1",
+        "settlement_sources": {
+          "gamma": "https://gamma-api.polymarket.com/markets/7996333",
+          "clob": "https://clob.polymarket.com/markets/0x01be251d44729f3d3051ef090ea4670262000000000000000000000000000000"
+        },
+        "clob_resolution": {
+          "condition_id": "0x01be251d44729f3d3051ef090ea4670262000000000000000000000000000000",
+          "closed": true,
+          "tokens": [
+            {
+              "token_id": "788269944552832609805430190156785263605695103145044942815909943625774006272",
+              "outcome": "Yes",
+              "winner": false
+            },
+            {
+              "token_id": "788269944552832609805430190156785263605695103145044942815909943625774006273",
+              "outcome": "No",
+              "winner": true
+            }
+          ]
+        }
+      }
     },
     {
       "key": "2026-12-23:Polymarket:8007797:over",
@@ -26853,16 +26890,53 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99444",
       "budget_usd": "10.00",
       "shares": "11.94",
       "entry_price": "0.83",
       "entry_fee_usd": "0.08424",
       "spent_usd": "9.99444",
-      "unspent_usd": "0.00556"
+      "unspent_usd": "0.00556",
+      "last_checked_at": "2026-12-24T19:46:09.121969+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-24T19:46:09.121993+00:00",
+      "settlement_source": "https://clob.polymarket.com/markets/0x0118c48fecd1f4f6072930259bc11b5303000000000000000000000000000000",
+      "settlement_evidence": {
+        "id": "8007797",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": null,
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null,
+        "settlement_adapter": "clob_confirmed_winner_v1",
+        "settlement_sources": {
+          "gamma": "https://gamma-api.polymarket.com/markets/8007797",
+          "clob": "https://clob.polymarket.com/markets/0x0118c48fecd1f4f6072930259bc11b5303000000000000000000000000000000"
+        },
+        "clob_resolution": {
+          "condition_id": "0x0118c48fecd1f4f6072930259bc11b5303000000000000000000000000000000",
+          "closed": true,
+          "tokens": [
+            {
+              "token_id": "496073800634364049452090859199461230011436006688746262205531117188911464448",
+              "outcome": "Yes",
+              "winner": false
+            },
+            {
+              "token_id": "496073800634364049452090859199461230011436006688746262205531117188911464449",
+              "outcome": "No",
+              "winner": true
+            }
+          ]
+        }
+      }
     },
     {
       "key": "2026-12-23:Polymarket:7996460:over",
@@ -26952,16 +27026,53 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "10.29",
+      "net_profit_usd": "0.29373",
       "budget_usd": "10.00",
       "shares": "10.29",
       "entry_price": "0.97",
       "entry_fee_usd": "0.01497",
       "spent_usd": "9.99627",
-      "unspent_usd": "0.00373"
+      "unspent_usd": "0.00373",
+      "last_checked_at": "2026-12-24T19:46:09.433638+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-24T19:46:09.433663+00:00",
+      "settlement_source": "https://clob.polymarket.com/markets/0x01c9fd7948bbc0e1c429fd819001bef053000000000000000000000000000000",
+      "settlement_evidence": {
+        "id": "7996460",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": null,
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null,
+        "settlement_adapter": "clob_confirmed_winner_v1",
+        "settlement_sources": {
+          "gamma": "https://gamma-api.polymarket.com/markets/7996460",
+          "clob": "https://clob.polymarket.com/markets/0x01c9fd7948bbc0e1c429fd819001bef053000000000000000000000000000000"
+        },
+        "clob_resolution": {
+          "condition_id": "0x01c9fd7948bbc0e1c429fd819001bef053000000000000000000000000000000",
+          "closed": true,
+          "tokens": [
+            {
+              "token_id": "809198520242728663938403002511201869305373416719597172685512150684295757824",
+              "outcome": "Yes",
+              "winner": true
+            },
+            {
+              "token_id": "809198520242728663938403002511201869305373416719597172685512150684295757825",
+              "outcome": "No",
+              "winner": false
+            }
+          ]
+        }
+      }
     },
     {
       "key": "2026-12-23:Polymarket:8002011:under",
@@ -27070,16 +27181,53 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0.00",
+      "net_profit_usd": "-9.99396",
       "budget_usd": "10.00",
       "shares": "16.33",
       "entry_price": "0.6",
       "entry_fee_usd": "0.19596",
       "spent_usd": "9.99396",
-      "unspent_usd": "0.00604"
+      "unspent_usd": "0.00604",
+      "last_checked_at": "2026-12-24T19:46:09.744314+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-24T19:46:09.744339+00:00",
+      "settlement_source": "https://clob.polymarket.com/markets/0x01df3c8c75aae73abafbe491308279dd5a000000000000000000000000000000",
+      "settlement_evidence": {
+        "id": "8002011",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": null,
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"1\", \"0\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null,
+        "settlement_adapter": "clob_confirmed_winner_v1",
+        "settlement_sources": {
+          "gamma": "https://gamma-api.polymarket.com/markets/8002011",
+          "clob": "https://clob.polymarket.com/markets/0x01df3c8c75aae73abafbe491308279dd5a000000000000000000000000000000"
+        },
+        "clob_resolution": {
+          "condition_id": "0x01df3c8c75aae73abafbe491308279dd5a000000000000000000000000000000",
+          "closed": true,
+          "tokens": [
+            {
+              "token_id": "846737635594030569039516691755301985170426299028133037399993004041615441920",
+              "outcome": "Yes",
+              "winner": true
+            },
+            {
+              "token_id": "846737635594030569039516691755301985170426299028133037399993004041615441921",
+              "outcome": "No",
+              "winner": false
+            }
+          ]
+        }
+      }
     },
     {
       "key": "2026-12-23:Polymarket:7999246:under",
@@ -27200,16 +27348,53 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "16.33",
+      "net_profit_usd": "6.33604",
       "budget_usd": "10.00",
       "shares": "16.33",
       "entry_price": "0.6",
       "entry_fee_usd": "0.19596",
       "spent_usd": "9.99396",
-      "unspent_usd": "0.00604"
+      "unspent_usd": "0.00604",
+      "last_checked_at": "2026-12-24T19:46:10.061586+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-24T19:46:10.061612+00:00",
+      "settlement_source": "https://clob.polymarket.com/markets/0x01873700c090cc7135dea5366a58e9d338000000000000000000000000000000",
+      "settlement_evidence": {
+        "id": "7999246",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": null,
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null,
+        "settlement_adapter": "clob_confirmed_winner_v1",
+        "settlement_sources": {
+          "gamma": "https://gamma-api.polymarket.com/markets/7999246",
+          "clob": "https://clob.polymarket.com/markets/0x01873700c090cc7135dea5366a58e9d338000000000000000000000000000000"
+        },
+        "clob_resolution": {
+          "condition_id": "0x01873700c090cc7135dea5366a58e9d338000000000000000000000000000000",
+          "closed": true,
+          "tokens": [
+            {
+              "token_id": "691216818656948444296327838233056544963319881012388508314469669791126781952",
+              "outcome": "Yes",
+              "winner": false
+            },
+            {
+              "token_id": "691216818656948444296327838233056544963319881012388508314469669791126781953",
+              "outcome": "No",
+              "winner": true
+            }
+          ]
+        }
+      }
     },
     {
       "key": "2026-12-23:Polymarket:7995549:under",
@@ -27324,16 +27509,53 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "20.30",
+      "net_profit_usd": "10.30266",
       "budget_usd": "10.00",
       "shares": "20.30",
       "entry_price": "0.48",
       "entry_fee_usd": "0.25334",
       "spent_usd": "9.99734",
-      "unspent_usd": "0.00266"
+      "unspent_usd": "0.00266",
+      "last_checked_at": "2026-12-24T19:46:10.420924+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-24T19:46:10.420947+00:00",
+      "settlement_source": "https://clob.polymarket.com/markets/0x01423798b92bb1dfb9b849e46f2e77e188000000000000000000000000000000",
+      "settlement_evidence": {
+        "id": "7995549",
+        "ticker": null,
+        "status": null,
+        "result": null,
+        "closed": true,
+        "umaResolutionStatus": null,
+        "outcomes": "[\"Yes\", \"No\"]",
+        "outcomePrices": "[\"0\", \"1\"]",
+        "settlement_value_dollars": null,
+        "settlement_ts": null,
+        "settlement_adapter": "clob_confirmed_winner_v1",
+        "settlement_sources": {
+          "gamma": "https://gamma-api.polymarket.com/markets/7995549",
+          "clob": "https://clob.polymarket.com/markets/0x01423798b92bb1dfb9b849e46f2e77e188000000000000000000000000000000"
+        },
+        "clob_resolution": {
+          "condition_id": "0x01423798b92bb1dfb9b849e46f2e77e188000000000000000000000000000000",
+          "closed": true,
+          "tokens": [
+            {
+              "token_id": "569308468320355607087020978857215275261445248688867982382064510891903156224",
+              "outcome": "Yes",
+              "winner": false
+            },
+            {
+              "token_id": "569308468320355607087020978857215275261445248688867982382064510891903156225",
+              "outcome": "No",
+              "winner": true
+            }
+          ]
+        }
+      }
     },
     {
       "key": "2026-12-23:Kalshi:KXNBAPTS-26DEC23CHIMIA-MIABADEBAYO13-20:over",
@@ -27410,16 +27632,35 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0",
+      "net_profit_usd": "-9.6446",
       "budget_usd": "10.00",
       "shares": "17",
       "entry_price": "0.55",
       "entry_fee_usd": "0.2946",
       "spent_usd": "9.6446",
-      "unspent_usd": "0.3554"
+      "unspent_usd": "0.3554",
+      "last_checked_at": "2026-12-24T19:46:10.706100+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-24T19:46:10.706125+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC23CHIMIA-MIABADEBAYO13-20",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC23CHIMIA-MIABADEBAYO13-20",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-24T03:08:03.871507Z",
+        "settlement_adapter": null,
+        "settlement_sources": null,
+        "clob_resolution": null
+      }
     },
     {
       "key": "2026-12-23:Kalshi:KXNBAPTS-26DEC23CHAORL-CHABMILLER24-30:over",
@@ -27496,16 +27737,35 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "104",
+      "net_profit_usd": "94.0437",
       "budget_usd": "10.00",
       "shares": "104",
       "entry_price": "0.09",
       "entry_fee_usd": "0.5963",
       "spent_usd": "9.9563",
-      "unspent_usd": "0.0437"
+      "unspent_usd": "0.0437",
+      "last_checked_at": "2026-12-24T19:46:10.772291+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-24T19:46:10.772315+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC23CHAORL-CHABMILLER24-30",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC23CHAORL-CHABMILLER24-30",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-24T02:39:59.00342Z",
+        "settlement_adapter": null,
+        "settlement_sources": null,
+        "clob_resolution": null
+      }
     },
     {
       "key": "2026-12-23:Kalshi:KXNBAPTS-26DEC23OKCNOP-OKCSGILGEOUSALEXANDER2-25:over",
@@ -27582,16 +27842,35 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0",
+      "net_profit_usd": "-9.9640",
       "budget_usd": "10.00",
       "shares": "12",
       "entry_price": "0.82",
       "entry_fee_usd": "0.1240",
       "spent_usd": "9.9640",
-      "unspent_usd": "0.0360"
+      "unspent_usd": "0.0360",
+      "last_checked_at": "2026-12-24T19:46:10.837966+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-24T19:46:10.837986+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC23OKCNOP-OKCSGILGEOUSALEXANDER2-25",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC23OKCNOP-OKCSGILGEOUSALEXANDER2-25",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-24T03:41:14.103842Z",
+        "settlement_adapter": null,
+        "settlement_sources": null,
+        "clob_resolution": null
+      }
     },
     {
       "key": "2026-12-23:Kalshi:KXNBAPTS-26DEC23CHIMIA-MIABADEBAYO13-30:over",
@@ -27668,16 +27947,35 @@
         ],
         "defender_context": null
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0",
+      "net_profit_usd": "-9.9366",
       "budget_usd": "10.00",
       "shares": "78",
       "entry_price": "0.12",
       "entry_fee_usd": "0.5766",
       "spent_usd": "9.9366",
-      "unspent_usd": "0.0634"
+      "unspent_usd": "0.0634",
+      "last_checked_at": "2026-12-24T19:46:10.903531+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-24T19:46:10.903551+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC23CHIMIA-MIABADEBAYO13-30",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC23CHIMIA-MIABADEBAYO13-30",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-24T03:08:08.816405Z",
+        "settlement_adapter": null,
+        "settlement_sources": null,
+        "clob_resolution": null
+      }
     },
     {
       "key": "2026-12-23:Kalshi:KXNBAPTS-26DEC23INDPHX-INDPSIAKAM43-25:under",
@@ -27772,16 +28070,35 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "15",
+      "net_profit_usd": "5.3052",
       "budget_usd": "10.00",
       "shares": "15",
       "entry_price": "0.63",
       "entry_fee_usd": "0.2448",
       "spent_usd": "9.6948",
-      "unspent_usd": "0.3052"
+      "unspent_usd": "0.3052",
+      "last_checked_at": "2026-12-24T19:46:10.969374+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-24T19:46:10.969394+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC23INDPHX-INDPSIAKAM43-25",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC23INDPHX-INDPSIAKAM43-25",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-24T04:33:33.799394Z",
+        "settlement_adapter": null,
+        "settlement_sources": null,
+        "clob_resolution": null
+      }
     },
     {
       "key": "2026-12-23:Kalshi:KXNBAPTS-26DEC23MINMIL-MILKWARE9-15:under",
@@ -27877,16 +28194,35 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "loss",
+      "payout_usd": "0",
+      "net_profit_usd": "-9.6745",
       "budget_usd": "10.00",
       "shares": "18",
       "entry_price": "0.52",
       "entry_fee_usd": "0.3145",
       "spent_usd": "9.6745",
-      "unspent_usd": "0.3255"
+      "unspent_usd": "0.3255",
+      "last_checked_at": "2026-12-24T19:46:11.035374+00:00",
+      "payout_per_share": "0",
+      "settled_at": "2026-12-24T19:46:11.035396+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC23MINMIL-MILKWARE9-15",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC23MINMIL-MILKWARE9-15",
+        "status": "finalized",
+        "result": "yes",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "1.0000",
+        "settlement_ts": "2026-12-24T03:18:08.999534Z",
+        "settlement_adapter": null,
+        "settlement_sources": null,
+        "clob_resolution": null
+      }
     },
     {
       "key": "2026-12-23:Kalshi:KXNBAPTS-26DEC23CHAORL-CHACWHITE3-10:under",
@@ -27984,16 +28320,35 @@
           "method": "Available rotation players; recent defensive honors and observed block production. No tracking-based POA grade."
         }
       },
-      "status": "pending",
-      "result": null,
-      "payout_usd": null,
-      "net_profit_usd": null,
+      "status": "settled",
+      "result": "win",
+      "payout_usd": "117",
+      "net_profit_usd": "107.0372",
       "budget_usd": "10.00",
       "shares": "117",
       "entry_price": "0.08",
       "entry_fee_usd": "0.6028",
       "spent_usd": "9.9628",
-      "unspent_usd": "0.0372"
+      "unspent_usd": "0.0372",
+      "last_checked_at": "2026-12-24T19:46:11.102735+00:00",
+      "payout_per_share": "1",
+      "settled_at": "2026-12-24T19:46:11.102757+00:00",
+      "settlement_source": "https://external-api.kalshi.com/trade-api/v2/markets/KXNBAPTS-26DEC23CHAORL-CHACWHITE3-10",
+      "settlement_evidence": {
+        "id": null,
+        "ticker": "KXNBAPTS-26DEC23CHAORL-CHACWHITE3-10",
+        "status": "finalized",
+        "result": "no",
+        "closed": null,
+        "umaResolutionStatus": null,
+        "outcomes": null,
+        "outcomePrices": null,
+        "settlement_value_dollars": "0.0000",
+        "settlement_ts": "2026-12-24T02:39:48.847659Z",
+        "settlement_adapter": null,
+        "settlement_sources": null,
+        "clob_resolution": null
+      }
     }
   ]
 }
