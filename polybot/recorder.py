@@ -327,6 +327,9 @@ def run(http, watch_minutes, worktree=None):
         current = now()
         day = current.astimezone(ET).date()
         games = scoreboard(http, day)
+        if not games:
+            LOG.info("No pregame NBA games on the %s Eastern slate", day)
+            break
         current = now()
         due = defaultdict(list)
         upcoming = []
