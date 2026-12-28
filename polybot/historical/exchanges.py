@@ -9,6 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal
 from functools import lru_cache
 from pathlib import Path
+from statistics import median
 
 from .. import kalshi, markets, settlement
 from ..http import SourceError
@@ -152,7 +153,7 @@ def observations(archive, market, start):
 
 
 def listed_lines(event, games):
-    """Pair only the primary spread and total at their later listing time."""
+    """Summarize available line ladders without using eventual volume or settlement."""
     slug = re.fullmatch(r"nba-([a-z]+)-([a-z]+)-(\d{4}-\d\d-\d\d)", event["slug"])
     if not slug:
         return None
@@ -163,26 +164,27 @@ def listed_lines(event, games):
     labels = event.get("title", "").split(" vs. ")
     if len(labels) != 2:
         return None
-    primary = {}
+    spreads, totals, times = set(), set(), []
     for market in event["markets"]:
-        kind, group = market.get("sportsMarketType"), str(market.get("groupItemThreshold"))
-        if (kind, group) not in (("spreads", "1"), ("totals", "2")):
+        kind = market.get("sportsMarketType")
+        if kind not in ("spreads", "totals") or market.get("line") is None or not market.get("startDate"):
             continue
-        if kind in primary or market.get("line") is None or not market.get("startDate"):
-            return None
-        primary[kind] = market
-    if len(primary) != 2:
+        stamp = utc(market["startDate"])
+        if stamp >= game[2]:
+            continue
+        value = float(market["line"])
+        if kind == "spreads":
+            teams = markets.array(market.get("outcomes"))
+            if len(teams) != 2 or set(teams) != set(labels):
+                continue
+            spreads.add(value if teams[0] == labels[1] else -value)
+        else:
+            totals.add(value)
+        times.append(stamp)
+    if not spreads or not totals:
         return None
-    spread, total = primary["spreads"], primary["totals"]
-    teams = markets.array(spread.get("outcomes"))
-    if len(teams) != 2 or set(teams) != set(labels):
-        return None
-    stamp = max(utc(m["startDate"]) for m in primary.values())
-    if stamp >= game[2]:
-        return None
-    home_spread = float(spread["line"]) * (1 if teams[0] == labels[1] else -1)
-    return game_line(game[0], game[1], "Polymarket", "Gamma", "listed",
-                     home_spread, float(total["line"]), stamp)
+    return game_line(game[0], game[1], "Polymarket", "Gamma", "listed_median",
+                     median(spreads), median(totals), max(times))
 
 
 class SettlementArchive:

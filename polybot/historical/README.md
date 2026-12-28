@@ -37,8 +37,8 @@ copy of the quotes branch. Run a single writer per output root.
   snapshots. Historical ESPN injury lists can reflect later roster updates.
 - `game_lines` stores signed home spreads, totals and implied team points.
   Retrospective ESPN lines lack trustworthy publication times. The Polymarket
-  listing timestamp is the later of the primary spread and total listings.
-  These are listed thresholds and carry no guarantee of an executable price.
+  listing timestamp is the latest listing used in the median of each set of distinct
+  pre-tip strikes. These are indicative thresholds, not executable prices.
 - `exchange_markets` stores integer scoring milestones, market-specific rules
   and verified payouts. A missing player ID or payout stays null. `exchange_prices`
   keeps historical observations and live quotes separately. Candle prices do not
