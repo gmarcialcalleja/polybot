@@ -7,7 +7,7 @@ def interval(value, draws):
     return {"value": float(value), "ci_95": np.quantile(draws, [.025, .975]).tolist()}
 
 
-def score(days, games, outcomes, predictions):
+def score(days, games, outcomes, predictions, *, references=("v3", "market")):
     """Aggregate per player-game, then resample entire Eastern game days."""
     days = np.asarray(days)
     y = np.asarray(outcomes, dtype=float)
@@ -42,7 +42,7 @@ def score(days, games, outcomes, predictions):
     results = {}
     for name, scores in estimates.items():
         item = {k: interval(*v) for k, v in scores.items()}
-        for ref in ("v3", "market"):
+        for ref in references:
             if ref in estimates and name != ref:
                 item["vs_" + ref] = {
                     key: interval(value - estimates[ref][key][0], runs - estimates[ref][key][1])
