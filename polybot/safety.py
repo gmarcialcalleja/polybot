@@ -89,6 +89,11 @@ def probabilities(forecast, venue, side, threshold):
 
 def price(row, forecast, at, limits):
     check_snapshot(row, at, limits)
+    return price_order(row, forecast, limits)
+
+
+def price_order(row, forecast, limits, *, estimate=False):
+    """Price a validated live order or a historical sensitivity scenario."""
     venue, side = row["venue"], row["side"]
     probability, payout = probabilities(forecast, venue, side, row["threshold"])
     fees = row["fees"]
@@ -97,7 +102,7 @@ def price(row, forecast, at, limits):
         "minimum_shares": row.get("min_order_size") or 0, "fee_type": fees.get("type"),
         "fee_multiplier": fees.get("multiplier"), "fee_enabled": fees.get("enabled"),
         "fee_schedule": fees.get("schedule"),
-    })
+    }, require_depth=not estimate)
     ask = ledger.number(order["entry_price"])
     cost = ledger.number(order["spent_usd"]) / ledger.number(order["shares"])
     edge = payout - cost
@@ -113,13 +118,6 @@ def price(row, forecast, at, limits):
 
 def select(rows, forecasts, existing, at, limits=Limits()):
     """Rank across both venues. Settled and pending stakes both count toward daily limits."""
-    exposure = Counter()
-    keys = set()
-    for bet in existing:
-        keys.add(bet["key"])
-        spend = ledger.number(bet["spent_usd"])
-        for key in (bet["date"], bet["game_id"], (bet["game_id"], bet["player_id"])):
-            exposure[key] += spend
     candidates, rejected = [], Counter()
     for row in rows:
         try:
@@ -129,6 +127,17 @@ def select(rows, forecasts, existing, at, limits=Limits()):
             candidates.append((key, row, quote))
         except (KeyError, ValueError, TypeError, ArithmeticError, SourceError) as exc:
             rejected[str(exc)] += 1
+    return allocate(candidates, existing, at, limits, rejected)
+
+
+def allocate(candidates, existing, at, limits, rejected):
+    exposure = Counter()
+    keys = set()
+    for bet in existing:
+        keys.add(bet["key"])
+        spend = ledger.number(bet["spent_usd"])
+        for key in (bet["date"], bet["game_id"], (bet["game_id"], bet["player_id"])):
+            exposure[key] += spend
     selected = []
     for key, row, quote in sorted(candidates, key=lambda x: (-x[2]["net_edge"], x[0])):
         game, player = row["game_id"], row["player_id"]
@@ -147,6 +156,7 @@ def select(rows, forecasts, existing, at, limits=Limits()):
                              "market_id": row["market_id"], "venue": row["venue"], "side": row["side"],
                              "player": row["player"], "threshold": row["threshold"],
                              "token": row.get("token_id"), "quote_at": row["captured_at"],
-                             "recorded_at": at.isoformat(), "quote_snapshot": row, "status": "pending",
+                             "recorded_at": at.isoformat() if at is not None else None,
+                             "quote_snapshot": row, "status": "pending",
                              "result": None, "payout_usd": None, "net_profit_usd": None})
     return selected, rejected

@@ -44,7 +44,7 @@ def load(path=LEDGER):
         raise SourceError('Paper ledger is invalid; refusing to reset or overwrite history') from None
 
 
-def size_bet(pick):
+def size_bet(pick, *, require_depth=True):
     """Re-size the saved executable quote to $10, independent of UNIT_USD."""
     price = number(pick['price'])
     if not 0 < price < 1:
@@ -73,7 +73,7 @@ def size_bet(pick):
     fees = fee(count)
     spent = count*price+fees
     # Quotes must support the $10 paper order, not just a smaller UNIT_USD.
-    if number(pick['depth_usd']) < count*price:
+    if (require_depth or pick.get('depth_usd') is not None) and number(pick['depth_usd']) < count*price:
         raise SourceError('Insufficient saved depth for $10 paper budget')
     minimum = number(pick.get('minimum_shares', 0))
     if count < minimum:
