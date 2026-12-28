@@ -91,7 +91,7 @@ class Model:
                 for p, row in zip(self.plays(rows), mass)]
 
 
-def forecast_fixture(db, model, fixture, candidates):
+def forecast_fixture(db, model, fixture, candidates, *, as_of=None):
     """Forecast known pregame candidates (NBA player ID -> team) without target box scores.
 
     The caller supplies the matchup, the scheduled tip and the roster as known at
@@ -104,9 +104,10 @@ def forecast_fixture(db, model, fixture, candidates):
     if fixture.tip.tzinfo is None or fixture.day != fixture.tip.astimezone(ET).date():
         raise ValueError("Expected a timezone-aware tipoff and matching Eastern date")
     history = History()
-    past = fixtures(db, fixture.day + timedelta(days=1), cutoff=fixture.cutoff)
+    cutoff = min(fixture.cutoff, as_of) if as_of is not None else fixture.cutoff
+    past = fixtures(db, fixture.day + timedelta(days=1), cutoff=cutoff)
     for game, roster in sorted(past, key=lambda pair: pair[0].available_at):
-        if game.available_at < fixture.cutoff and game.game_id != fixture.game_id:
+        if game.available_at < cutoff and game.game_id != fixture.game_id:
             history.add(game, roster)
     inputs = {pid: history.features(fixture, pid, team) for pid, team in candidates.items()}
     eligible = {pid: values for pid, values in inputs.items() if values is not None}

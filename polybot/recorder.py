@@ -118,6 +118,7 @@ def scoreboard(http, day):
         odds = next(iter(competition.get("odds", [])), {})
         games[event["id"]] = {
             "id": event["id"], "start": start, "teams": sides,
+            "playoffs": event.get("season", {}).get("type") == 3,
             "espn": {"observed_at": observed, "provider": odds.get("provider", {}).get("name"),
                      "spread": odds.get("spread"), "spread_label": odds.get("details"),
                      "total": odds.get("overUnder")},
@@ -245,8 +246,8 @@ def capture_book(http, contracts, context, target):
     return rows, [error] if error else []
 
 
-def capture(http, day, games, snapshot, target):
-    events, contracts, errors = discover(http, day)
+def capture(http, day, games, snapshot, target, *, discovery=None):
+    events, contracts, errors = discovery if discovery is not None else discover(http, day)
     jobs = []
     for game in games:
         codes = {s["team"] for s in game["teams"]}
