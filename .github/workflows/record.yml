@@ -1,0 +1,59 @@
+name: NBA quote recorder
+
+on:
+  schedule:
+    # Start ahead of the windows. The recorder waits for each ESPN tipoff
+    # offset rather than treating Actions start time as the quote time.
+    - cron: '43 8 * * *'
+      timezone: America/New_York
+    # Overlap coverage to accommodate delayed starts, including the morning.
+    - cron: '13 6,11,15,19 * * *'
+      timezone: America/New_York
+  workflow_dispatch:
+    inputs:
+      watch_minutes:
+        description: Minutes to watch scheduled targets (0 for a manual preview)
+        type: number
+        default: 0
+
+permissions:
+  contents: write
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Record pregame books
+        env:
+          WATCH: ${{ github.event_name == 'schedule' && '330' || inputs.watch_minutes }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$WATCH" == "0" ]]; then
+            python -m polybot.recorder
+            exit 0
+          fi
+          if [[ ! "$WATCH" =~ ^[0-9]+$ ]] || (( WATCH > 330 )); then
+            echo "watch_minutes must be between 0 and 330"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git worktree add --detach "$RUNNER_TEMP/quotes" HEAD
+          git -C "$RUNNER_TEMP/quotes" switch --orphan quotes
+          python -m polybot.recorder --watch-minutes "$WATCH" --publish-worktree "$RUNNER_TEMP/quotes"
+      - name: Save this run's quotes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nba-quotes-${{ github.run_id }}-${{ github.run_attempt }}
+          path: tracking/quotes/*.jsonl
+          retention-days: 14
+          if-no-files-found: ignore
